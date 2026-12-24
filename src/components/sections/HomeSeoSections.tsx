@@ -12,8 +12,8 @@ export function HomeOverview({
 }) {
   return (
     <section className="py-10 sm:py-12">
-      <h2 className="section-heading max-w-4xl">{title}</h2>
-      <div className="prose-content mt-5 grid gap-4 lg:grid-cols-2 lg:gap-x-12 lg:gap-y-5">
+      <h2 className="section-heading max-w-3xl">{title}</h2>
+      <div className="prose-content mt-5 max-w-3xl space-y-4">
         {paragraphs.map((paragraph) => (
           <p key={paragraph.slice(0, 48)}>{paragraph}</p>
         ))}

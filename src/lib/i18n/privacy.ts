@@ -54,6 +54,17 @@ const nl: PrivacyContent = {
       ],
     },
     {
+      id: "business-interest",
+      title: "Zakelijke interesse-registratie",
+      paragraphs: [
+        "Bedrijven kunnen interesse registreren in een voorgestelde BelgiumVignette Business-dienst voor groepsbestellingen en wagenparkbeheer. Deze registratie staat los van de eenmalige e-mailmelding voor particulieren.",
+        "Bij een zakelijke registratie verzamelen wij bedrijfsnaam, contactpersoon, zakelijk e-mailadres, optioneel telefoonnummer, land van vestiging, type onderneming, geschat aantal voertuigen, optionele registratielanden, optionele gewenste vignetduur, optionele interesse in functies, optionele aanvullende vragen, datum en tijdstip van toestemming, toestemmingsversie, taal en bronpagina.",
+        "Wij verzamelen in deze fase geen nummerplaten of wagenparkbestanden. Zakelijke leads worden apart opgeslagen en niet toegevoegd aan de lijst voor de eenmalige e-mailmelding.",
+        "Wij gebruiken deze gegevens om de vraag naar de voorgestelde zakelijke dienst te begrijpen en om contact op te nemen over de ontwikkeling en beschikbaarheid. Wij versturen geen nieuwsbrieven of andere marketingberichten.",
+        "De rechtsgrond is uw toestemming, overeenkomstig artikel 6, lid 1, onder a AVG. U kunt uw toestemming op ieder moment intrekken via info@tolls.be.",
+      ],
+    },
+    {
       id: "retention",
       title: "3. Bewaartermijn en verwijdering",
       paragraphs: [
@@ -72,7 +83,7 @@ const nl: PrivacyContent = {
         "**Vercel — websitehosting**",
         "Onze website wordt gehost via Vercel. Voor het functioneren en beveiligen van de website kunnen technische gegevens worden verwerkt, waaronder IP-adressen, serververzoeken en technische loggegevens.",
         "**Supabase — opslag van inschrijvingen**",
-        "Wij gebruiken Supabase om de gegevens van bezoekers die zich aanmelden voor de eenmalige e-mailmelding op te slaan.",
+        "Wij gebruiken Supabase om de gegevens op te slaan van bezoekers die zich aanmelden voor de eenmalige e-mailmelding en van bedrijven die zakelijke interesse registreren.",
         "De inschrijvingsgegevens worden opgeslagen in de Europese regio die voor onze database is ingesteld.",
         "Afhankelijk van de gebruikte dienstverlening kunnen gegevens ook buiten de Europese Economische Ruimte worden verwerkt of toegankelijk zijn. Waar vereist worden passende waarborgen toegepast overeenkomstig de AVG.",
       ],
@@ -206,6 +217,18 @@ const en: PrivacyContent = {
       ],
     },
     {
+      id: "business-interest",
+      title: "Business interest registration",
+      paragraphs: [
+        "Companies may register interest in a proposed BelgiumVignette Business service for bulk vignette ordering and fleet administration. This registration is separate from the one-time consumer email notification.",
+        "When you register business interest, we collect company name, contact person, business email address, optional phone number, country of company registration, business type, estimated number of vehicles, optional vehicle registration countries, optional preferred vignette validity periods, optional feature interests, optional additional requirements, the date and time of consent, the consent version, language and source page.",
+        "We do not collect vehicle registration numbers or fleet documents at this stage. Business leads are stored separately and are not added to the consumer notification list.",
+        "We use this data to understand demand for the proposed business service and to contact you about its development and availability. We do not send promotional newsletters or unrelated marketing emails.",
+        "The legal basis for this processing is your consent, pursuant to Article 6(1)(a) GDPR. You may withdraw your consent at any time by emailing info@tolls.be.",
+        "We keep business lead data only for as long as needed to follow up on the proposed service, or until you withdraw consent, unless a legal obligation requires further retention.",
+      ],
+    },
+    {
       id: "retention",
       title: "3. Retention and deletion",
       paragraphs: [
@@ -224,7 +247,7 @@ const en: PrivacyContent = {
         "**Vercel — website hosting**",
         "Our website is hosted via Vercel. Technical data may be processed to operate and secure the website, including IP addresses, server requests and technical logs.",
         "**Supabase — signup storage**",
-        "We use Supabase to store data from visitors who sign up for the one-time email notification.",
+        "We use Supabase to store data from visitors who sign up for the one-time email notification and from companies that register business interest.",
         "Signup data is stored in the European region configured for our database.",
         "Depending on the services used, data may also be processed or accessible outside the European Economic Area. Where required, appropriate safeguards are applied in accordance with the GDPR.",
       ],
@@ -358,6 +381,17 @@ const de: PrivacyContent = {
       ],
     },
     {
+      id: "business-interest",
+      title: "Registrierung von Geschäftsinteresse",
+      paragraphs: [
+        "Unternehmen können Interesse an einem geplanten BelgiumVignette-Business-Dienst für Sammelbestellungen und Fuhrparkverwaltung registrieren. Diese Registrierung ist von der einmaligen Verbraucherbenachrichtigung getrennt.",
+        "Bei der Registrierung erfassen wir Firmenname, Ansprechpartner, geschäftliche E-Mail-Adresse, optionale Telefonnummer, Sitzland, Unternehmensart, geschätzte Fahrzeugzahl, optionale Zulassungsländer, optionale gewünschte Gültigkeitsdauern, optionale Funktionsinteressen, optionale zusätzliche Angaben, Zeitpunkt und Version der Einwilligung, Sprache und Quellseite.",
+        "Wir erfassen in dieser Phase keine Kennzeichen oder Fuhrparkdateien. Geschäfts-Leads werden getrennt gespeichert und nicht in die Liste für die einmalige E-Mail-Benachrichtigung aufgenommen.",
+        "Wir verwenden diese Daten, um die Nachfrage nach dem geplanten Dienst zu verstehen und Sie über Entwicklung und Verfügbarkeit zu kontaktieren. Wir versenden keine Newsletter oder sonstigen Marketing-E-Mails.",
+        "Rechtsgrundlage ist Ihre Einwilligung gemäß Art. 6 Abs. 1 lit. a DSGVO. Sie können die Einwilligung jederzeit über info@tolls.be widerrufen.",
+      ],
+    },
+    {
       id: "retention",
       title: "3. Speicherdauer und Löschung",
       paragraphs: [
@@ -376,7 +410,7 @@ const de: PrivacyContent = {
         "**Vercel — Website-Hosting**",
         "Unsere Website wird über Vercel gehostet. Zur Funktion und Sicherheit der Website können technische Daten verarbeitet werden, darunter IP-Adressen, Serveranfragen und technische Protokolle.",
         "**Supabase — Speicherung von Anmeldungen**",
-        "Wir nutzen Supabase zur Speicherung der Daten von Besuchern, die sich für die einmalige E-Mail-Benachrichtigung anmelden.",
+        "Wir nutzen Supabase zur Speicherung der Daten von Besuchern, die sich für die einmalige E-Mail-Benachrichtigung anmelden, sowie von Unternehmen, die Geschäftsinteresse registrieren.",
         "Anmeldedaten werden in der für unsere Datenbank konfigurierten europäischen Region gespeichert.",
         "Je nach genutzten Diensten können Daten auch außerhalb des Europäischen Wirtschaftsraums verarbeitet oder zugänglich sein. Soweit erforderlich werden geeignete Garantien gemäß der DSGVO angewandt.",
       ],
@@ -510,6 +544,17 @@ const fr: PrivacyContent = {
       ],
     },
     {
+      id: "business-interest",
+      title: "Inscription d'intérêt professionnel",
+      paragraphs: [
+        "Les entreprises peuvent enregistrer leur intérêt pour un service BelgiumVignette Business envisagé, destiné aux commandes groupées et à la gestion de flotte. Cette inscription est distincte de la notification e-mail unique destinée aux particuliers.",
+        "Lors de l'inscription, nous collectons le nom de l'entreprise, la personne de contact, l'adresse e-mail professionnelle, un numéro de téléphone facultatif, le pays d'établissement, le type d'activité, le nombre estimé de véhicules, les pays d'immatriculation facultatifs, les durées de vignette souhaitées, les fonctionnalités d'intérêt, les questions complémentaires, la date et la version du consentement, la langue et la page source.",
+        "À ce stade, nous ne collectons pas de plaques d'immatriculation ni de fichiers de flotte. Les leads professionnels sont stockés séparément et ne sont pas ajoutés à la liste de notification unique.",
+        "Nous utilisons ces données pour comprendre la demande et vous contacter au sujet du développement et de la disponibilité du service proposé. Nous n'envoyons pas de newsletters ni d'autres e-mails marketing.",
+        "La base juridique est votre consentement, conformément à l'article 6, paragraphe 1, point a, du RGPD. Vous pouvez le retirer à tout moment via info@tolls.be.",
+      ],
+    },
+    {
       id: "retention",
       title: "3. Durée de conservation et suppression",
       paragraphs: [
@@ -528,7 +573,7 @@ const fr: PrivacyContent = {
         "**Vercel — hébergement du site**",
         "Notre site est hébergé via Vercel. Des données techniques peuvent être traitées pour le fonctionnement et la sécurité du site, notamment des adresses IP, des requêtes serveur et des journaux techniques.",
         "**Supabase — stockage des inscriptions**",
-        "Nous utilisons Supabase pour stocker les données des visiteurs qui s'inscrivent à la notification e-mail unique.",
+        "Nous utilisons Supabase pour stocker les données des visiteurs qui s'inscrivent à la notification e-mail unique et des entreprises qui enregistrent un intérêt professionnel.",
         "Les données d'inscription sont stockées dans la région européenne configurée pour notre base de données.",
         "Selon les services utilisés, des données peuvent également être traitées ou accessibles en dehors de l'Espace économique européen. Le cas échéant, des garanties appropriées sont appliquées conformément au RGPD.",
       ],
@@ -659,6 +704,16 @@ const es: PrivacyContent = {
           "Puede retirar su consentimiento en cualquier momento enviando un correo a info@tolls.be.",
         ],
       },
+      "business-interest": {
+        title: "Registro de interés empresarial",
+        paragraphs: [
+          "Las empresas pueden registrar su interés en un servicio previsto de BelgiumVignette Business para pedidos agrupados y gestión de flotas. Este registro es independiente de la notificación única por correo para particulares.",
+          "Al registrarse, recopilamos el nombre de la empresa, la persona de contacto, el correo profesional, un teléfono opcional, el país de establecimiento, el tipo de empresa, el número estimado de vehículos, países de matriculación opcionales, duraciones de viñeta preferidas, funciones de interés, requisitos adicionales, la fecha y versión del consentimiento, el idioma y la página de origen.",
+          "En esta fase no recopilamos matrículas ni archivos de flota. Los leads empresariales se almacenan por separado y no se añaden a la lista de la notificación única.",
+          "Usamos estos datos para comprender la demanda y contactarle sobre el desarrollo y la disponibilidad del servicio propuesto. No enviamos boletines ni otros correos de marketing.",
+          "La base jurídica es su consentimiento, conforme al artículo 6, apartado 1, letra a, del RGPD. Puede retirarlo en cualquier momento escribiendo a info@tolls.be.",
+        ],
+      },
       retention: {
         title: "3. Plazo de conservación y eliminación",
         paragraphs: [
@@ -676,7 +731,7 @@ const es: PrivacyContent = {
           "**Vercel — alojamiento del sitio web**",
           "Nuestro sitio web se aloja a través de Vercel. Pueden tratarse datos técnicos para el funcionamiento y la seguridad del sitio, incluidas direcciones IP, solicitudes al servidor y registros técnicos.",
           "**Supabase — almacenamiento de inscripciones**",
-          "Utilizamos Supabase para almacenar los datos de los visitantes que se inscriben en la notificación única por correo electrónico.",
+          "Utilizamos Supabase para almacenar los datos de los visitantes que se inscriben en la notificación única por correo electrónico y de las empresas que registran interés empresarial.",
           "Los datos de inscripción se almacenan en la región europea configurada para nuestra base de datos.",
           "Según los servicios utilizados, los datos también pueden tratarse o ser accesibles fuera del Espacio Económico Europeo. Cuando sea necesario, se aplican garantías adecuadas conforme al RGPD.",
         ],
@@ -807,6 +862,16 @@ const it: PrivacyContent = {
           "Potete revocare il consenso in qualsiasi momento inviando un'e-mail a info@tolls.be.",
         ],
       },
+      "business-interest": {
+        title: "Registrazione di interesse aziendale",
+        paragraphs: [
+          "Le aziende possono registrare interesse per un servizio BelgiumVignette Business previsto per ordini multipli e gestione della flotta. Questa registrazione è distinta dalla notifica e-mail unica per i privati.",
+          "In fase di registrazione raccogliamo nome dell'azienda, referente, e-mail aziendale, telefono facoltativo, paese di stabilimento, tipo di attività, numero stimato di veicoli, paesi di immatricolazione facoltativi, durate di vignetta preferite, funzioni di interesse, richieste aggiuntive, data e versione del consenso, lingua e pagina di origine.",
+          "In questa fase non raccogliamo targhe né file della flotta. I lead aziendali sono archiviati separatamente e non vengono aggiunti all'elenco della notifica unica.",
+          "Usiamo questi dati per comprendere la domanda e contattarvi sullo sviluppo e sulla disponibilità del servizio proposto. Non inviamo newsletter né altre e-mail di marketing.",
+          "La base giuridica è il vostro consenso, ai sensi dell'articolo 6, paragrafo 1, lettera a, del GDPR. Potete revocarlo in qualsiasi momento scrivendo a info@tolls.be.",
+        ],
+      },
       retention: {
         title: "3. Periodo di conservazione e cancellazione",
         paragraphs: [
@@ -824,7 +889,7 @@ const it: PrivacyContent = {
           "**Vercel — hosting del sito web**",
           "Il nostro sito web è ospitato tramite Vercel. Per il funzionamento e la sicurezza del sito possono essere trattati dati tecnici, tra cui indirizzi IP, richieste al server e log tecnici.",
           "**Supabase — archiviazione delle iscrizioni**",
-          "Utilizziamo Supabase per archiviare i dati dei visitatori che si iscrivono alla notifica e-mail una tantum.",
+          "Utilizziamo Supabase per archiviare i dati dei visitatori che si iscrivono alla notifica e-mail una tantum e delle aziende che registrano un interesse aziendale.",
           "I dati di iscrizione sono archiviati nella regione europea configurata per il nostro database.",
           "A seconda dei servizi utilizzati, i dati possono anche essere trattati o accessibili al di fuori dello Spazio economico europeo. Ove richiesto, sono applicate garanzie adeguate conformemente al GDPR.",
         ],
@@ -1003,6 +1068,17 @@ function getPolishSections(): PrivacyContent["sections"] {
         ],
       },
       {
+        id: "business-interest",
+        title: "Rejestracja zainteresowania firm",
+        paragraphs: [
+          "Firmy mogą zgłosić zainteresowanie planowaną usługą BelgiumVignette Business dotyczącą zamówień zbiorczych i zarządzania flotą. Ta rejestracja jest niezależna od jednorazowego powiadomienia e-mail dla osób prywatnych.",
+          "Przy rejestracji zbieramy nazwę firmy, osobę kontaktową, służbowy adres e-mail, opcjonalny numer telefonu, kraj siedziby, rodzaj działalności, szacowaną liczbę pojazdów, opcjonalne kraje rejestracji, preferowane okresy ważności, interesujące funkcje, dodatkowe uwagi, datę i wersję zgody, język oraz stronę źródłową.",
+          "Na tym etapie nie zbieramy numerów rejestracyjnych ani plików floty. Kontakty biznesowe są przechowywane osobno i nie są dodawane do listy jednorazowego powiadomienia.",
+          "Używamy tych danych, aby zrozumieć zapotrzebowanie i skontaktować się w sprawie rozwoju oraz dostępności planowanej usługi. Nie wysyłamy newsletterów ani innych wiadomości marketingowych.",
+          "Podstawą prawną jest zgoda zgodnie z art. 6 ust. 1 lit. a RODO. Zgodę można wycofać w dowolnym momencie, pisząc na info@tolls.be.",
+        ],
+      },
+      {
         id: "retention",
         title: "3. Okres przechowywania i usuwanie",
         paragraphs: [
@@ -1021,7 +1097,7 @@ function getPolishSections(): PrivacyContent["sections"] {
           "**Vercel — hosting strony**",
           "Nasza strona jest hostowana przez Vercel. Do działania i zabezpieczenia strony mogą być przetwarzane dane techniczne, w tym adresy IP, żądania serwera i logi techniczne.",
           "**Supabase — przechowywanie zapisów**",
-          "Korzystamy z Supabase do przechowywania danych odwiedzających zapisanych na jednorazowe powiadomienie e-mail.",
+          "Korzystamy z Supabase do przechowywania danych odwiedzających zapisanych na jednorazowe powiadomienie e-mail oraz firm rejestrujących zainteresowanie ofertą biznesową.",
           "Dane zapisów są przechowywane w europejskim regionie skonfigurowanym dla naszej bazy danych.",
           "W zależności od używanych usług dane mogą być także przetwarzane lub dostępne poza Europejskim Obszarem Gospodarczym. W razie potrzeby stosowane są odpowiednie zabezpieczenia zgodnie z RODO.",
         ],

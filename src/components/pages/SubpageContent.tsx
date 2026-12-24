@@ -13,6 +13,7 @@ import { RateMatrixTable } from "@/components/ui/RateMatrixTable";
 import { LinkedProse } from "@/components/ui/LinkedProse";
 import { NewsIndexContent } from "@/components/pages/NewsContent";
 import OfficialNotice from "@/components/OfficialNotice";
+import BusinessCallout from "@/components/business/BusinessCallout";
 import type { Article } from "@/lib/content/articles/types";
 import type { Locale } from "@/lib/i18n/config";
 import { vignetteTableCountries } from "@/lib/route-checker/data";
@@ -139,7 +140,11 @@ export function PricesPageContent({ dict }: { dict: Dictionary }) {
       <section className="mt-10 min-w-0" id="tarieven">
         <h2 className="section-heading">{content.matrixTitle}</h2>
         <div className="mt-4">
-          <RateMatrixTable matrix={content.rateMatrix} caption={content.matrixTitle} />
+          <RateMatrixTable
+            matrix={content.rateMatrix}
+            caption={content.matrixTitle}
+            locale={dict.locale}
+          />
         </div>
         <p className="mt-4 text-sm text-text-muted">{content.matrixNote}</p>
         <p className="mt-4">
@@ -266,6 +271,8 @@ export function PricesPageContent({ dict }: { dict: Dictionary }) {
         </div>
       ) : null}
 
+      <BusinessCallout locale={dict.locale} />
+
       <div className="mt-12">
         <Newsletter
           locale={dict.locale}
@@ -306,6 +313,8 @@ export function ForeignPageContent({ dict }: { dict: Dictionary }) {
       <div className="mt-10">
         <ContentSections sections={content.sections} />
       </div>
+      <BusinessCallout locale={dict.locale} />
+
       <div className="mt-12">
         <Newsletter
           locale={dict.locale}
@@ -417,6 +426,8 @@ export function BuyPageContent({ dict }: { dict: Dictionary }) {
           ))}
         </ol>
       </section>
+      <BusinessCallout locale={dict.locale} />
+
       <div className="mt-12">
         <Newsletter
           locale={dict.locale}
@@ -832,6 +843,7 @@ export function VignetteProductPageContent({
           </li>
         </ul>
       </section>
+      {pageKey === "annualVignette" ? <BusinessCallout locale={dict.locale} /> : null}
       <PageFaqSection faqs={content.faqs} />
       <div className="mt-12">
         <Newsletter

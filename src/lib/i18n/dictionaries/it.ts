@@ -33,6 +33,7 @@ const dictionary: BaseDictionary = {
     exemptions: "Esenzioni",
     fines: "Sanzioni",
     buy: "Come acquistare",
+    business: "Aziende",
     tolls: "Pedaggi",
     news: "Notizie e aggiornamenti",
     privacy: "Privacy",
@@ -95,13 +96,18 @@ const dictionary: BaseDictionary = {
       description:
         "Controlla i corridoi autostradali tipici da, verso o attraverso il Belgio e scopri dove possono applicare vignetta, vignetta prevista o pedaggi per tratto.",
     },
+    business: {
+      title: "Vignetta belga per aziende e flotte | Ordini multipli",
+      description:
+        "Vignette belghe per l’intera flotta. Registrate il vostro interesse per ordini multipli, gestione centralizzata, fatturazione aziendale e promemoria di rinnovo.",
+    },
   },
   common: {
     disclaimer:
       "BelgiumVignette.be è un sito informativo indipendente e non è collegato al governo belga, alle Fiandre, alla Vallonia o a Bruxelles. Questo sito ha esclusivamente scopo informativo. Le date, le tariffe e le condizioni indicate possono cambiare. Per le informazioni più aggiornate e ufficiali, consultate sempre i siti delle autorità belghe competenti.",
     lastUpdated: "Ultimo aggiornamento",
-    lastUpdatedDate: "4 novembre 2026",
-    lastUpdatedIso: "2026-11-04",
+    lastUpdatedDate: "24 dicembre 2026",
+    lastUpdatedIso: "2026-12-24",
     readMore: "Scopri di più",
     relatedSite: "https://tolls.be/en",
     relatedSiteLabel: "Tolls.be — informazioni indipendenti sui pedaggi in Belgio",
@@ -114,7 +120,7 @@ const dictionary: BaseDictionary = {
     officialNotice: {
       title: "Importante: verificate sempre le informazioni ufficiali",
       provisionalNote:
-        "Attenzione: La vignetta stradale belga non è ancora stata introdotta. La data di inizio prevista è il 1 maggio 2027. Tutte le informazioni restano subordinate all'approvazione parlamentare definitiva. Prima del viaggio verificate sempre le informazioni aggiornate su Vlaanderen.be.",
+        "Attenzione: La vignetta stradale belga non è ancora stata introdotta. La data di inizio prevista è il 1 maggio 2027. Date, tariffe e condizioni attualmente pubblicate dal governo fiammingo e dalle altre regioni belghe sono disposizioni previste, non una legislazione nazionale belga già confermata. L'approvazione parlamentare definitiva è ancora in sospeso. Prima del viaggio verificate sempre le informazioni ufficiali regionali aggiornate.",
       paragraphs: [
         "BelgiumVignette.be è un sito informativo indipendente e non è collegato al governo belga. La vignetta stradale belga è ancora in preparazione. Le date, le tariffe e le condizioni indicate possono cambiare.",
         "Ci impegniamo a fornire informazioni corrette e aggiornate, ma non possiamo garantire che tutte le informazioni siano sempre complete o aggiornate. Prima di viaggiare o acquistare, verificate sempre le informazioni più recenti sui siti ufficiali delle autorità belghe competenti.",
@@ -146,7 +152,7 @@ const dictionary: BaseDictionary = {
       ctaSecondary: "Avvisami all'apertura delle vendite",
     },
     decisionTree: {
-      title: "Ti serve una vignetta?",
+      title: "Scegliete la vostra situazione",
       options: [
         { label: "Auto belga", href: "prices" },
         { label: "Auto olandese", href: "foreign", anchor: "netherlands" },
@@ -181,7 +187,7 @@ const dictionary: BaseDictionary = {
     overview: {
       title: "Vignetta stradale belga: cosa è previsto per il 2027",
       paragraphs: [
-        "Il Belgio prevede di introdurre una vignetta stradale digitale dal 1 maggio 2027. La vignetta belga si applicherebbe alle autovetture fino a 3,5 tonnellate su strade regionali e autostrade belghe.",
+        "Il Belgio prevede di introdurre una vignetta stradale digitale dal 1 maggio 2027. La vignetta belga si applicherebbe alle autovetture fino a 3,5 tonnellate su strade regionali e autostrade belghe. Si tratta ancora di piani regionali pubblicati, non di una legislazione nazionale belga già confermata.",
         "Le auto estere sarebbero incluse. Gli automobilisti di Francia, Paesi Bassi, Germania e altri paesi avrebbero bisogno di una vignetta per usare le strade belghe coperte.",
         "Non sarebbe un adesivo sul parabrezza. La vignetta autostradale belga sarebbe digitale e collegata alla targa, con controlli anche tramite telecamere ANPR.",
         "Secondo le tariffe pubblicate dal governo fiammingo, il prezzo dipende dalla norma Euro e dalla durata: da €8,10 al giorno per i veicoli a zero emissioni e €9 al giorno per Euro 4+, fino a €90–€125 all'anno. Sono previsti anche 10 giorni, 1 mese e 2 mesi.",
@@ -240,22 +246,28 @@ const dictionary: BaseDictionary = {
     timelineTitle: "Date chiave (secondo i piani)",
     timeline: [
       {
-        date: "March 2026",
+        date: "Marzo 2026",
         title: "Piani presentati",
         description:
-          "Il governo fiammingo presenta la proposta. Restano da ottenere l'approvazione della Vallonia, di Bruxelles e della Commissione europea.",
+          "Il governo fiammingo presenta la proposta. Da allora sono stati pubblicati piani regionali coordinati, ma l'approvazione parlamentare definitiva è ancora in sospeso.",
       },
       {
-        date: "1 May 2027",
+        date: "2 aprile 2027",
+        title: "Avvio previsto della vendita delle vignette",
+        description:
+          "Avvio previsto della vendita online tramite il sito ufficiale o un partner autorizzato, secondo le informazioni ufficiali attualmente pubblicate.",
+      },
+      {
+        date: "1 maggio 2027",
         title: "Introduzione prevista",
         description:
           "Inizio previsto della vignetta stradale digitale, subordinato all'approvazione definitiva.",
       },
       {
-        date: "1 July 2027",
-        title: "Applicazione prevista",
+        date: "1 luglio 2027",
+        title: "Applicazione prevista — ancora da verificare",
         description:
-          "Fine prevista del periodo di tolleranza e inizio delle sanzioni, subordinati all'approvazione definitiva.",
+          "Inizio previsto delle sanzioni dopo il periodo di sensibilizzazione di maggio e giugno, secondo i documenti preparatori fiamminghi e subordinato all'approvazione definitiva.",
       },
     ],
     faqTitle: "Domande frequenti",
@@ -427,7 +439,7 @@ const dictionary: BaseDictionary = {
   foreign: {
     title: "Le auto estere hanno bisogno della vignetta belga?",
     intro:
-      "Sì, secondo i piani attuali. Le auto passeggeri immatricolate all'estero avranno bisogno della vignetta belga dal 1° maggio 2027 quando utilizzano le strade belghe coperte. Il sistema previsto non distingue tra targhe belghe e estere: un'auto immatricolata nei Paesi Bassi, in Francia, in Germania o in un altro paese dovrebbe richiedere la stessa vignetta digitale di un veicolo belga. Le regole definitive potrebbero ancora cambiare fino all'approvazione e al lancio ufficiale del sistema.",
+      "Sì, secondo i piani attuali. Le auto passeggeri immatricolate all'estero avranno bisogno della vignetta belga dal 1° maggio 2027 quando utilizzano le strade belghe coperte. Il sistema previsto non distingue tra targhe belghe e estere: un'auto immatricolata nei Paesi Bassi, in Francia, in Germania o in un altro paese dovrebbe richiedere la stessa vignetta digitale di un veicolo belga. Questi piani regionali attualmente pubblicati non costituiscono ancora una legislazione nazionale confermata. Le regole definitive potrebbero ancora cambiare fino all'approvazione e al lancio ufficiale del sistema.",
     sections: [
       {
         id: "eu-rules",
@@ -642,7 +654,8 @@ const dictionary: BaseDictionary = {
     noArticles: "Nessun articolo pubblicato ancora. Torna presto.",
   },
   newsletter: {
-    emailPlaceholder: "Indirizzo email",
+    emailLabel: "Indirizzo email",
+    emailPlaceholder: "nome@esempio.com",
     consentLabel:
       "Autorizzo BelgiumVignette.be a inviarmi una sola e-mail non appena la vendita ufficiale o autorizzata della vignetta stradale belga sarà disponibile. Dopo l'invio, i miei dati saranno cancellati dai sistemi attivi. Posso revocare il consenso in qualsiasi momento.",
     success: "Grazie! Sei iscritto.",

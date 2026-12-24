@@ -33,6 +33,7 @@ const dictionary: BaseDictionary = {
     exemptions: "Scutiri",
     fines: "Amenzi",
     buy: "Cum se cumpără",
+    business: "Companii",
     tolls: "Taxe",
     news: "Știri și actualizări",
     privacy: "Confidențialitate",
@@ -95,13 +96,18 @@ const dictionary: BaseDictionary = {
       description:
         "Verificați coridoare tipice de autostradă spre, din sau prin Belgia și vedeți unde se aplică vinietă, vinietă planificată sau taxe pe tronson.",
     },
+    business: {
+      title: "Vinietă belgiană pentru companii și flote | Comenzi în masă",
+      description:
+        "Viniete belgiene pentru întreaga flotă. Înregistrați interesul pentru comenzi în masă, gestionare centralizată, facturare pentru companii și remindere de reînnoire.",
+    },
   },
   common: {
     disclaimer:
       "BelgiumVignette.be este un site informativ independent și nu este afiliat guvernului belgian, Flandrei, Valoniei sau Bruxelles-ului. Acest site are exclusiv scop informativ. Datele, tarifele și condițiile menționate pot fi modificate. Pentru cele mai actuale și oficiale informații, verificați întotdeauna site-urile autorităților belgiene competente.",
     lastUpdated: "Ultima actualizare",
-    lastUpdatedDate: "4 noiembrie 2026",
-    lastUpdatedIso: "2026-11-04",
+    lastUpdatedDate: "24 decembrie 2026",
+    lastUpdatedIso: "2026-12-24",
     readMore: "Citește mai mult",
     relatedSite: "https://tolls.be/en",
     relatedSiteLabel: "Tolls.be — informații independente despre taxele rutiere din Belgia",
@@ -114,7 +120,7 @@ const dictionary: BaseDictionary = {
     officialNotice: {
       title: "Important: verificați întotdeauna informațiile oficiale",
       provisionalNote:
-        "Atenție: Vinieta rutieră belgiană nu a fost încă introdusă. Data planificată de start este 1 mai 2027. Toate informațiile rămân sub rezerva aprobării parlamentare definitive. Verificați întotdeauna informațiile actuale pe Vlaanderen.be înainte de călătorie.",
+        "Atenție: Vinieta rutieră belgiană nu a fost încă introdusă. Data planificată de start este 1 mai 2027. Datele, tarifele și condițiile publicate în prezent de guvernul flamand și de celelalte regiuni belgiene sunt dispoziții planificate, nu o legislație națională belgiană deja confirmată. Aprobarea parlamentară definitivă este încă în așteptare. Verificați întotdeauna informațiile oficiale regionale actuale înainte de călătorie.",
       paragraphs: [
         "BelgiumVignette.be este un site de informare independent și nu este legat de guvernul belgian. Vinieta rutieră belgiană este încă în pregătire. Datele, tarifele și condițiile menționate se pot modifica.",
         "Ne străduim să oferim informații corecte și actuale, dar nu putem garanta că toate informațiile sunt complete sau actuale în orice moment. Înainte de călătorie sau cumpărare, verificați întotdeauna cele mai recente informații pe site-urile oficiale ale autorităților belgiene competente.",
@@ -146,7 +152,7 @@ const dictionary: BaseDictionary = {
       ctaSecondary: "Notificare la deschiderea vânzării",
     },
     decisionTree: {
-      title: "Aveți nevoie de o vinietă?",
+      title: "Alegeți situația dumneavoastră",
       options: [
         { label: "Mașină belgiană", href: "prices" },
         { label: "Mașină olandeză", href: "foreign", anchor: "netherlands" },
@@ -181,7 +187,7 @@ const dictionary: BaseDictionary = {
     overview: {
       title: "Vinieta rutieră belgiană: ce este planificat pentru 2027",
       paragraphs: [
-        "Belgia plănuiește introducerea unei viniete rutiere digitale din 1 mai 2027. Vinieta belgiană s-ar aplica autoturismelor de până la 3,5 tone pe drumurile regionale și autostrăzile belgiene.",
+        "Belgia plănuiește introducerea unei viniete rutiere digitale din 1 mai 2027. Vinieta belgiană s-ar aplica autoturismelor de până la 3,5 tone pe drumurile regionale și autostrăzile belgiene. Acestea rămân planuri regionale publicate, nu o legislație națională belgiană deja confirmată.",
         "Mașinile străine ar fi incluse. Șoferii din Franța, Țările de Jos, Germania și alte țări ar avea nevoie de o vinietă pentru a folosi drumurile belgiene acoperite.",
         "Nu ar fi un autocolant pe parbriz. Vinieta de autostradă belgiană ar fi digitală și legată de numărul de înmatriculare, cu verificări inclusiv prin camere ANPR.",
         "Conform tarifelor publicate de guvernul flamand, prețul depinde de Euronormă și durată: de la €8,10 pe zi pentru vehicule fără emisii și €9 pe zi pentru Euro 4+, până la €90–€125 pe an. Sunt planificate și 10 zile, 1 lună și 2 luni.",
@@ -239,11 +245,17 @@ const dictionary: BaseDictionary = {
       "Acestea sunt tarifele publicate în prezent de guvernul flamand. Introducerea rămâne condiționată de aprobarea finală.",
     timelineTitle: "Date cheie (conform planurilor)",
     timeline: [
-{
+      {
         date: "Martie 2026",
         title: "Planuri prezentate",
         description:
-          "Guvernul flamand prezintă propunerea. Aprobarea Valoniei, Bruxelles-ului și Comisiei Europene este încă în așteptare.",
+          "Guvernul flamand prezintă propunerea. De atunci au fost publicate planuri regionale coordonate, dar aprobarea parlamentară definitivă este încă în așteptare.",
+      },
+      {
+        date: "2 aprilie 2027",
+        title: "Începutul planificat al vânzării vinietelor",
+        description:
+          "Începutul vizat al vânzării online prin site-ul oficial sau un partener autorizat, conform informațiilor oficiale publicate în prezent.",
       },
       {
         date: "1 mai 2027",
@@ -253,9 +265,9 @@ const dictionary: BaseDictionary = {
       },
       {
         date: "1 iulie 2027",
-        title: "Aplicare planificată",
+        title: "Aplicare planificată — încă de verificat",
         description:
-          "Data vizată pentru încheierea perioadei de toleranță și începerea amenzilor, sub rezerva aprobării finale.",
+          "Începutul vizat al amenzilor după perioada de informare din mai și iunie, conform documentelor pregătitoare flamande și sub rezerva aprobării finale.",
       },
     ],
     faqTitle: "Întrebări frecvente",
@@ -427,7 +439,7 @@ const dictionary: BaseDictionary = {
   foreign: {
     title: "Au mașinile străine nevoie de vigneta Belgia?",
     intro:
-      "Da, conform planurilor actuale. Autoturismele înmatriculate în străinătate vor avea nevoie de vigneta Belgia de la 1 mai 2027 când folosesc drumurile belgiene acoperite. Sistemul planificat nu distinge între numere de înmatriculare belgiene și străine — o mașină înmatriculată în Olanda, Franța, Germania sau altă țară ar trebui să necesite aceeași vignetă digitală ca un vehicul belgian. Regulile finale pot încă suferi modificări până când sistemul este aprobat și lansat oficial.",
+      "Da, conform planurilor actuale. Autoturismele înmatriculate în străinătate vor avea nevoie de vigneta Belgia de la 1 mai 2027 când folosesc drumurile belgiene acoperite. Sistemul planificat nu distinge între numere de înmatriculare belgiene și străine — o mașină înmatriculată în Olanda, Franța, Germania sau altă țară ar trebui să necesite aceeași vignetă digitală ca un vehicul belgian. Aceste planuri regionale publicate în prezent nu constituie încă o legislație națională confirmată. Regulile finale pot încă suferi modificări până când sistemul este aprobat și lansat oficial.",
     sections: [
       {
         id: "eu-rules",
@@ -642,7 +654,8 @@ const dictionary: BaseDictionary = {
     noArticles: "Niciun articol publicat încă. Reveniți în curând.",
   },
   newsletter: {
-    emailPlaceholder: "Adresă de e-mail",
+    emailLabel: "Adresă de e-mail",
+    emailPlaceholder: "nume@exemplu.ro",
     consentLabel:
       "Autorizez BelgiumVignette.be să îmi trimită un singur e-mail când vânzarea oficială sau autorizată a vinietei rutiere belgiene va fi disponibilă. După trimitere, datele mele vor fi șterse din sistemele active. Îmi pot retrage consimțământul oricând.",
     success: "Mulțumim! Sunteți abonat.",

@@ -1,12 +1,19 @@
+import type { Locale } from "@/lib/i18n/config";
 import type { RateMatrix } from "@/lib/i18n/types";
+import { formatRateAmount } from "@/lib/i18n/rate-matrix";
 
 export function RateMatrixTable({
   matrix,
   caption,
+  locale,
 }: {
   matrix: RateMatrix;
   caption?: string;
+  locale?: Locale;
 }) {
+  const format = (value: string) =>
+    locale ? formatRateAmount(value, locale) : value;
+
   return (
     <div className="table-wrap rate-matrix-wrap">
       <table className="content-table rate-matrix-table min-w-[40rem]">
@@ -31,11 +38,11 @@ export function RateMatrixTable({
               <th scope="row" className="!whitespace-normal">
                 {row.label}
               </th>
-              <td>{row.day}</td>
-              <td>{row.tenDays}</td>
-              <td>{row.month}</td>
-              <td>{row.twoMonths}</td>
-              <td>{row.year}</td>
+              <td>{format(row.day)}</td>
+              <td>{format(row.tenDays)}</td>
+              <td>{format(row.month)}</td>
+              <td>{format(row.twoMonths)}</td>
+              <td>{format(row.year)}</td>
             </tr>
           ))}
         </tbody>

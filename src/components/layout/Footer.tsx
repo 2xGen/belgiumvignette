@@ -1,7 +1,7 @@
 import Link from "next/link";
 import type { Locale } from "@/lib/i18n/config";
 import type { Dictionary } from "@/lib/i18n/types";
-import { getLocalizedPath, pageKeys } from "@/lib/routes";
+import { getLocalizedPath, isPageAvailable, pageKeys } from "@/lib/routes";
 import CookieSettingsButton from "@/components/CookieSettingsButton";
 import { BrandMark } from "@/components/brand/BrandMark";
 
@@ -12,7 +12,9 @@ export default function Footer({
   locale: Locale;
   dict: Dictionary;
 }) {
-  const navItems = pageKeys.filter((key) => key !== "home");
+  const navItems = pageKeys.filter(
+    (key) => key !== "home" && isPageAvailable(locale, key),
+  );
 
   return (
     <footer className="mt-auto bg-bg-footer text-sm text-white">

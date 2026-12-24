@@ -33,6 +33,7 @@ const dictionary: BaseDictionary = {
     exemptions: "Exemptions",
     fines: "Fines",
     buy: "How to buy",
+    business: "Business",
     tolls: "Tolls",
     news: "News & updates",
     privacy: "Privacy",
@@ -95,13 +96,18 @@ const dictionary: BaseDictionary = {
       description:
         "Check typical motorway corridors to, from or through Belgium and see where a vignette, planned vignette or route-specific tolls may apply.",
     },
+    business: {
+      title: "Belgium Vignette for Businesses & Fleets | Bulk Orders",
+      description:
+        "Belgian road vignettes for your entire fleet. Register your interest in bulk vignette ordering, centralized vehicle management, business invoicing and renewal reminders.",
+    },
   },
   common: {
     disclaimer:
-      "BelgiumVignette.be is an independent information site and is not affiliated with the Belgian government, Flanders, Wallonia or Brussels. This website is for information purposes only. The dates, rates and conditions mentioned may change. For the most current and official information, always check the websites of the competent Belgian authorities.",
+      "BelgiumVignette.be is an independent information website and is not affiliated with the Belgian government or regional authorities. The information provided is subject to change. Always consult the competent authorities for the latest official regulations, rates and conditions.",
     lastUpdated: "Last updated",
-    lastUpdatedDate: "4 November 2026",
-    lastUpdatedIso: "2026-11-04",
+    lastUpdatedDate: "24 December 2026",
+    lastUpdatedIso: "2026-12-24",
     readMore: "Read more",
     relatedSite: "https://tolls.be/en",
     relatedSiteLabel: "Tolls.be — independent Belgium toll information",
@@ -114,7 +120,7 @@ const dictionary: BaseDictionary = {
     officialNotice: {
       title: "Important: always check the official information",
       provisionalNote:
-        "Please note: The Belgian road vignette has not yet been introduced. The planned start date is 1 May 2027. All information remains subject to final parliamentary approval. Always check the latest information on Vlaanderen.be before travelling.",
+        "Please note: The Belgian road vignette has not yet been introduced. The planned start date is 1 May 2027. The dates, rates and conditions currently published by the Flemish government and the other Belgian regions are planned arrangements, not yet confirmed nationwide legislation. Final parliamentary approval is still pending. Always check the latest official regional information before travelling.",
       paragraphs: [
         "BelgiumVignette.be is an independent information site and is not affiliated with the Belgian government. The Belgian road vignette is still being prepared. The dates, rates and conditions mentioned may change.",
         "We aim to provide accurate and up-to-date information, but we cannot guarantee that all information is complete or current at all times. Before travelling or purchasing, always check the latest information on the official websites of the competent Belgian authorities.",
@@ -146,7 +152,7 @@ const dictionary: BaseDictionary = {
       ctaSecondary: "Get notified when sales open",
     },
     decisionTree: {
-      title: "Do you need a vignette?",
+      title: "Choose your situation",
       options: [
         { label: "Belgian car", href: "prices" },
         { label: "Dutch car", href: "foreign", anchor: "netherlands" },
@@ -181,7 +187,7 @@ const dictionary: BaseDictionary = {
     overview: {
       title: "Belgium road vignette: what is planned for 2027",
       paragraphs: [
-        "Belgium plans to introduce a digital road vignette from 1 May 2027. The Belgium vignette would apply to passenger cars up to 3.5 tonnes on Belgian regional roads and motorways.",
+        "Belgium plans to introduce a digital road vignette from 1 May 2027. The Belgium vignette would apply to passenger cars up to 3.5 tonnes on Belgian regional roads and motorways. These remain published regional plans and are not yet confirmed nationwide Belgian legislation.",
         "Foreign cars would be included. Drivers from France, the Netherlands, Germany and other countries would need a vignette to use the covered Belgian roads.",
         "It would not be a windshield sticker. The Belgian motorway vignette would be digital and linked to the number plate, with checks including ANPR cameras.",
         "According to rates published by the Flemish government, the price depends on Euro standard and duration: from €8.10 per day for zero-emission vehicles and €9 per day for Euro 4+, up to €90–€125 per year. Options of 10 days, 1 month and 2 months are also planned.",
@@ -243,7 +249,13 @@ const dictionary: BaseDictionary = {
         date: "March 2026",
         title: "Plans presented",
         description:
-          "Flemish government presents proposal. Wallonia, Brussels and EU Commission approval still pending.",
+          "Flemish government presents the proposal. Coordinated regional plans have since been published, but final parliamentary approval is still pending.",
+      },
+      {
+        date: "2 April 2027",
+        title: "Planned start of vignette sales",
+        description:
+          "Intended start of online sales via the official website or an authorised partner, according to currently published official information.",
       },
       {
         date: "1 May 2027",
@@ -253,9 +265,9 @@ const dictionary: BaseDictionary = {
       },
       {
         date: "1 July 2027",
-        title: "Planned enforcement",
+        title: "Planned enforcement — subject to verification",
         description:
-          "Intended end of the tolerance period and start of fines, subject to final approval.",
+          "Intended start of fines after the planned May–June awareness period, according to Flemish preparatory documents and subject to final approval.",
       },
     ],
     faqTitle: "Frequently asked questions",
@@ -427,7 +439,7 @@ const dictionary: BaseDictionary = {
   foreign: {
     title: "Do foreign cars need a Belgium vignette?",
     intro:
-      "According to the current plans, yes. Foreign passenger cars will need a Belgium vignette from 1 May 2027 when using covered Belgian roads. The planned system does not distinguish between Belgian and foreign licence plates — a car registered in the Netherlands, France, Germany or another country is expected to require the same digital vignette as a Belgian vehicle. Final rules may still change until the system is officially approved and launched.",
+      "According to the current plans, yes. Foreign passenger cars will need a Belgium vignette from 1 May 2027 when using covered Belgian roads. The planned system does not distinguish between Belgian and foreign licence plates — a car registered in the Netherlands, France, Germany or another country is expected to require the same digital vignette as a Belgian vehicle. These currently published regional plans are not yet confirmed nationwide legislation, and final rules may still change until the system is officially approved and launched.",
     sections: [
       {
         id: "eu-rules",
@@ -642,14 +654,15 @@ const dictionary: BaseDictionary = {
     noArticles: "No articles published yet. Check back soon.",
   },
   newsletter: {
-    emailPlaceholder: "Email address",
+    emailLabel: "Email address",
+    emailPlaceholder: "name@example.com",
     consentLabel:
       "I give BelgiumVignette.be permission to send me one email when official or authorised sales of the Belgian road vignette become available. After sending, my data will be deleted from the active systems. I can withdraw my consent at any time.",
     success: "Thank you! You're subscribed.",
     error: "Something went wrong. Please try again.",
     privacyLink: "",
     independenceNote:
-      "BelgiumVignette.be is an independent information service and is not affiliated with the Belgian government. We do not currently sell the Belgian road vignette.",
+      "BelgiumVignette.be is an independent information website. We do not currently sell or reserve Belgian road vignettes.",
     sticky: {
       teaser: "Vignette not for sale yet — get notified when sales start",
       cta: "Sign up →",
@@ -657,14 +670,13 @@ const dictionary: BaseDictionary = {
     },
     intents: {
       home: {
-        title:
-          "Get notified when official sales of the Belgian vignette start",
+        title: "Get notified when Belgian vignette sales start",
         description:
-          "Sign up for a free email alert from BelgiumVignette.be, an independent information site. We are not a government body and do not sell vignettes ourselves. You will receive one notification when authorised sales become available.",
+          "Receive a free email notification when official or authorised sales become available.",
         benefits: [
-          "One notification when authorised sales start",
+          "One email notification",
           "Link to a recognised purchase channel",
-          "No unnecessary emails",
+          "No newsletters or unrelated marketing emails",
         ],
         submit: "Keep me updated",
       },

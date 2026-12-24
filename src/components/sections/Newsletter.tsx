@@ -75,8 +75,15 @@ export default function Newsletter({
       <>
         <form onSubmit={handleSubmit} className="space-y-3">
           <div>
-            <label htmlFor={inputId} className="sr-only">
-              {dict.newsletter.emailPlaceholder}
+            <label
+              htmlFor={inputId}
+              className={
+                variant === "hero"
+                  ? "mb-1.5 block text-sm font-semibold text-ink"
+                  : "sr-only"
+              }
+            >
+              {dict.newsletter.emailLabel}
             </label>
             <input
               id={inputId}
@@ -136,11 +143,11 @@ export default function Newsletter({
           {copy.title}
         </h2>
         {copy.description ? (
-          <p className="mt-3 text-sm leading-relaxed text-text-muted">
+          <p className="mt-2.5 text-sm leading-relaxed text-text-muted">
             {copy.description}
           </p>
         ) : null}
-        <ul className="mt-4 space-y-2">
+        <ul className="mt-3.5 space-y-1.5">
           {copy.benefits.map((item) => (
             <li key={item} className="flex items-start gap-2 text-sm text-text">
               <span className="font-bold text-accent-deep" aria-hidden>

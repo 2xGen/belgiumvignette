@@ -19,6 +19,7 @@ export const pageKeys = [
   "exemptions",
   "fines",
   "buy",
+  "business",
   "tolls",
   "news",
   "privacy",
@@ -154,6 +155,19 @@ export const routes: Record<Exclude<PageKey, "home">, Record<Locale, string>> = 
     da: "saadan-koeber-du",
     ro: "cum-cumpari",
   },
+  business: {
+    nl: "zakelijk",
+    fr: "entreprises",
+    en: "business",
+    de: "geschaeftskunden",
+    es: "empresas",
+    pl: "dla-firm",
+    cs: "pro-firmy",
+    it: "aziende",
+    sv: "foretag",
+    da: "erhverv",
+    ro: "companii",
+  },
   tolls: {
     nl: "tol-belgie",
     fr: "peages-belgique",
@@ -221,6 +235,19 @@ export const routes: Record<Exclude<PageKey, "home">, Record<Locale, string>> = 
   },
 };
 
+/** Pages that are not yet published in every locale. */
+export const pageLocales: Partial<Record<PageKey, readonly Locale[]>> = {};
+
+export function isPageAvailable(locale: Locale, pageKey: PageKey): boolean {
+  const allowed = pageLocales[pageKey];
+  return !allowed || allowed.includes(locale);
+}
+
+export function getAvailableLocales(pageKey: PageKey): Locale[] {
+  const allowed = pageLocales[pageKey];
+  return allowed ? locales.filter((locale) => allowed.includes(locale)) : [...locales];
+}
+
 export function getLocalizedPath(locale: Locale, pageKey: PageKey): string {
   if (pageKey === "home") return `/${locale}`;
   return `/${locale}/${routes[pageKey][locale]}`;
@@ -277,6 +304,10 @@ export function getAlternatePathForPathname(
   const pageKey = getPageKeyFromSlug(fromLocale, slug);
 
   if (!pageKey) {
+    return getLocalizedPath(toLocale, "home");
+  }
+
+  if (!isPageAvailable(toLocale, pageKey)) {
     return getLocalizedPath(toLocale, "home");
   }
 

@@ -217,10 +217,19 @@ body {
   border-bottom: 1px solid var(--border);
 }
 
+.rate-matrix-table thead th {
+  background: var(--bg-muted);
+  color: var(--ink);
+}
+
 .rate-matrix-table thead th:not(:first-child) {
   width: 14.4%;
   text-align: right;
   padding-left: 0.75rem;
+}
+
+.rate-matrix-table tbody tr:nth-child(even) {
+  background: rgba(238, 241, 246, 0.7);
 }
 
 .rate-matrix-table td {
@@ -443,7 +452,11 @@ body {
 }
 
 input[type="email"],
-input[type="text"] {
+input[type="text"],
+input[type="tel"],
+input[type="number"],
+select,
+textarea {
   border: 1px solid var(--border);
   border-radius: 999px;
   padding: 0.8rem 1.1rem;
@@ -455,8 +468,17 @@ input[type="text"] {
   transition: border-color 0.15s ease, box-shadow 0.15s ease;
 }
 
+textarea {
+  border-radius: 16px;
+  resize: vertical;
+}
+
 input[type="email"]:focus,
-input[type="text"]:focus {
+input[type="text"]:focus,
+input[type="tel"]:focus,
+input[type="number"]:focus,
+select:focus,
+textarea:focus {
   outline: none;
   border-color: var(--ink);
   box-shadow: 0 0 0 4px rgba(245, 197, 24, 0.25);

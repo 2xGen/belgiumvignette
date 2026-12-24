@@ -33,6 +33,7 @@ const dictionary: BaseDictionary = {
     exemptions: "Fritagelser",
     fines: "Bøder",
     buy: "Sådan køber du",
+    business: "Erhverv",
     tolls: "Vejafgifter",
     news: "Nyheder og opdateringer",
     privacy: "Privatliv",
@@ -95,13 +96,18 @@ const dictionary: BaseDictionary = {
       description:
         "Tjek typiske motorvejskorridorer til, fra eller gennem Belgien, og se hvor vignet, planlagt vignet eller strækningstakster kan gælde.",
     },
+    business: {
+      title: "Belgisk vignet til virksomheder og vognparker | Massebestillinger",
+      description:
+        "Belgiske vignetter til hele vognparken. Registrer interesse for massebestillinger, central flådestyring, virksomhedsfakturering og påmindelser.",
+    },
   },
   common: {
     disclaimer:
       "BelgiumVignette.be er et uafhængigt informationssite og er ikke tilknyttet den belgiske regering, Flandern, Vallonien eller Bruxelles. Dette website tjener udelukkende informationsformål. De nævnte datoer, takster og betingelser kan ændre sig. Tjek altid de mest aktuelle og officielle oplysninger på de kompetente belgiske myndigheders websites.",
     lastUpdated: "Sidst opdateret",
-    lastUpdatedDate: "4. november 2026",
-    lastUpdatedIso: "2026-11-04",
+    lastUpdatedDate: "24. december 2026",
+    lastUpdatedIso: "2026-12-24",
     readMore: "Læs mere",
     relatedSite: "https://tolls.be/en",
     relatedSiteLabel: "Tolls.be — uafhængig information om belgiske vejafgifter",
@@ -114,7 +120,7 @@ const dictionary: BaseDictionary = {
     officialNotice: {
       title: "Vigtigt: tjek altid de officielle oplysninger",
       provisionalNote:
-        "Bemærk: Den belgiske vejvignet er endnu ikke indført. Den planlagte startdato er 1. maj 2027. Alle oplysninger er under forbehold af endelig parlamentarisk godkendelse. Tjek altid de aktuelle oplysninger på Vlaanderen.be før din rejse.",
+        "Bemærk: Den belgiske vejvignet er endnu ikke indført. Den planlagte startdato er 1. maj 2027. Datoer, takster og vilkår, som den flamske regering og de øvrige belgiske regioner i øjeblikket offentliggør, er planlagte ordninger og endnu ikke bekræftet landsdækkende belgisk lovgivning. Endelig parlamentarisk godkendelse mangler stadig. Tjek altid de aktuelle officielle regionale oplysninger før din rejse.",
       paragraphs: [
         "BelgiumVignette.be er en uafhængig informationsside og er ikke knyttet til den belgiske regering. Den belgiske vejvignette er stadig under forberedelse. De nævnte datoer, takster og betingelser kan ændre sig.",
         "Vi bestræber os på korrekt og aktuel information, men kan ikke garantere, at alle oplysninger til enhver tid er fuldstændige eller aktuelle. Tjek før din rejse eller et køb altid de seneste oplysninger på de officielle websites hos de kompetente belgiske myndigheder.",
@@ -146,7 +152,7 @@ const dictionary: BaseDictionary = {
       ctaSecondary: "Få besked når salget åbner",
     },
     decisionTree: {
-      title: "Har du brug for et vignet?",
+      title: "Vælg din situation",
       options: [
         { label: "Belgisk bil", href: "prices" },
         { label: "Hollandsk bil", href: "foreign", anchor: "netherlands" },
@@ -181,7 +187,7 @@ const dictionary: BaseDictionary = {
     overview: {
       title: "Belgisk vejvignette: hvad er planlagt for 2027",
       paragraphs: [
-        "Belgien planlægger at indføre et digitalt vejvignet fra 1. maj 2027. Det belgiske vignet ville gælde for personbiler op til 3,5 ton på belgiske regionale veje og motorveje.",
+        "Belgien planlægger at indføre et digitalt vejvignet fra 1. maj 2027. Det belgiske vignet ville gælde for personbiler op til 3,5 ton på belgiske regionale veje og motorveje. Dette er stadig offentliggjorte regionale planer og endnu ikke bekræftet landsdækkende belgisk lovgivning.",
         "Udenlandske biler ville være omfattet. Bilister fra Frankrig, Nederlandene, Tyskland og andre lande ville have brug for et vignet for at bruge de dækkede belgiske veje.",
         "Det ville ikke være et klistermærke i forruden. Det belgiske motorvejsvignet ville være digitalt og knyttet til nummerpladen, med kontrol blandt andet via ANPR-kameraer.",
         "Ifølge de af den flamske regering offentliggjorte takster afhænger prisen af Euronorm og varighed: fra €8,10 pr. dag for emissionsfri køretøjer og €9 pr. dag for Euro 4+, til €90–€125 om året. Også 10 dage, 1 måned og 2 måneder er planlagt.",
@@ -239,11 +245,17 @@ const dictionary: BaseDictionary = {
       "Dette er de takster, der i øjeblikket er offentliggjort af den flamske regering. Indførelsen er stadig under forbehold af endelig godkendelse.",
     timelineTitle: "Vigtige datoer (ifølge planerne)",
     timeline: [
-{
+      {
         date: "Marts 2026",
         title: "Planer præsenteret",
         description:
-          "Den flamske regering præsenterer forslag. Vallonien, Bruxelles og EU-Kommissionens godkendelse afventes stadig.",
+          "Den flamske regering præsenterer forslaget. Siden da er koordinerede regionale planer offentliggjort, men endelig parlamentarisk godkendelse mangler stadig.",
+      },
+      {
+        date: "2. april 2027",
+        title: "Planlagt start på vignettesalg",
+        description:
+          "Tilsigtet start på onlinesalg via den officielle hjemmeside eller en autoriseret partner, ifølge de aktuelt offentliggjorte officielle oplysninger.",
       },
       {
         date: "1. maj 2027",
@@ -253,9 +265,9 @@ const dictionary: BaseDictionary = {
       },
       {
         date: "1. juli 2027",
-        title: "Planlagt håndhævelse",
+        title: "Planlagt håndhævelse — stadig at verificere",
         description:
-          "Tilsigtet slutdato for tolerancperioden og start på bøder med forbehold for endelig godkendelse.",
+          "Tilsigtet start på bøder efter den planlagte informationsperiode i maj og juni, ifølge flamske forberedende dokumenter og med forbehold for endelig godkendelse.",
       },
     ],
     faqTitle: "Ofte stillede spørgsmål",
@@ -427,7 +439,7 @@ const dictionary: BaseDictionary = {
   foreign: {
     title: "Har udenlandske biler brug for et belgisk vignet?",
     intro:
-      "Ja, ifølge de nuværende planer. Udenlandske personbiler skal have et belgisk vignet fra 1. maj 2027, når de bruger dækkede belgiske veje. Det planlagte system skelner ikke mellem belgiske og udenlandske nummerplader — en bil registreret i Nederlandene, Frankrig, Tyskland eller et andet land forventes at kræve det samme digitale vignet som et belgisk køretøj. De endelige regler kan stadig ændre sig, indtil systemet officielt godkendes og lanceres.",
+      "Ja, ifølge de nuværende planer. Udenlandske personbiler skal have et belgisk vignet fra 1. maj 2027, når de bruger dækkede belgiske veje. Det planlagte system skelner ikke mellem belgiske og udenlandske nummerplader — en bil registreret i Nederlandene, Frankrig, Tyskland eller et andet land forventes at kræve det samme digitale vignet som et belgisk køretøj. Disse aktuelt offentliggjorte regionale planer er endnu ikke bekræftet landsdækkende lovgivning. De endelige regler kan stadig ændre sig, indtil systemet officielt godkendes og lanceres.",
     sections: [
       {
         id: "eu-rules",
@@ -643,7 +655,8 @@ const dictionary: BaseDictionary = {
     noArticles: "Ingen artikler publiceret endnu. Tjek tilbage snart.",
   },
   newsletter: {
-    emailPlaceholder: "E-mailadresse",
+    emailLabel: "E-mailadresse",
+    emailPlaceholder: "navn@eksempel.dk",
     consentLabel:
       "Jeg giver BelgiumVignette.be tilladelse til at sende mig én e-mail, når det officielle eller autoriserede salg af den belgiske vejvignette bliver tilgængeligt. Efter afsendelse slettes mine oplysninger fra de aktive systemer. Jeg kan til enhver tid trække mit samtykke tilbage.",
     success: "Tak! Du er tilmeldt.",

@@ -33,6 +33,7 @@ const dictionary: BaseDictionary = {
     exemptions: "Osvobození",
     fines: "Pokuty",
     buy: "Jak koupit",
+    business: "Pro firmy",
     tolls: "Mýtné",
     news: "Novinky",
     privacy: "Ochrana soukromí",
@@ -95,13 +96,18 @@ const dictionary: BaseDictionary = {
       description:
         "Zkontrolujte typické dálniční koridory do, z nebo přes Belgii a zjistěte, kde platí známka, plánovaná známka nebo úsekové mýtné.",
     },
+    business: {
+      title: "Belgická známka pro firmy a vozové parky | Hromadné objednávky",
+      description:
+        "Belgické známky pro celý vozový park. Zaregistrujte zájem o hromadné objednávky, centrální správu vozidel, firemní fakturaci a připomínky obnovení.",
+    },
   },
   common: {
     disclaimer:
       "BelgiumVignette.be je nezávislý informační web a není spojen s belgickou vládou, Flandry, Valonskem ani Bruselem. Tento web slouží výhradně k informování. Uvedená data, sazby a podmínky se mohou změnit. Nejaktuálnější a oficiální informace vždy ověřujte na webech příslušných belgických orgánů.",
     lastUpdated: "Naposledy aktualizováno",
-    lastUpdatedDate: "4. listopadu 2026",
-    lastUpdatedIso: "2026-11-04",
+    lastUpdatedDate: "24. prosince 2026",
+    lastUpdatedIso: "2026-12-24",
     readMore: "Číst více",
     relatedSite: "https://tolls.be/en",
     relatedSiteLabel: "Tolls.be — nezávislé informace o mýtném v Belgii",
@@ -114,7 +120,7 @@ const dictionary: BaseDictionary = {
     officialNotice: {
       title: "Důležité: vždy ověřte oficiální informace",
       provisionalNote:
-        "Pozor: Belgická silniční známka ještě nebyla zavedena. Plánované datum zahájení je 1. května 2027. Všechny informace podléhají konečnému parlamentnímu schválení. Před cestou vždy zkontrolujte aktuální informace na Vlaanderen.be.",
+        "Pozor: Belgická silniční známka ještě nebyla zavedena. Plánované datum zahájení je 1. května 2027. Data, sazby a podmínky, které nyní zveřejňuje vlámská vláda a další belgické regiony, jsou plánovaná opatření, nikoli potvrzená celostátní belgická legislativa. Konečné parlamentní schválení stále chybí. Před cestou vždy zkontrolujte aktuální oficiální regionální informace.",
       paragraphs: [
         "BelgiumVignette.be je nezávislý informační web a není spojen s belgickou vládou. Belgická silniční známka je stále v přípravě. Uvedená data, sazby a podmínky se mohou změnit.",
         "Snažíme se poskytovat správné a aktuální informace, ale nemůžeme zaručit, že všechny informace jsou vždy úplné nebo aktuální. Před cestou nebo nákupem vždy zkontrolujte nejnovější informace na oficiálních webech příslušných belgických úřadů.",
@@ -146,7 +152,7 @@ const dictionary: BaseDictionary = {
       ctaSecondary: "Upozornění při zahájení prodeje",
     },
     decisionTree: {
-      title: "Potřebujete známku?",
+      title: "Vyberte svou situaci",
       options: [
         { label: "Belgické auto", href: "prices" },
         { label: "Nizozemské auto", href: "foreign", anchor: "netherlands" },
@@ -181,7 +187,7 @@ const dictionary: BaseDictionary = {
     overview: {
       title: "Belgická silniční známka: co je plánováno na 2027",
       paragraphs: [
-        "Belgie plánuje zavedení digitální silniční známky od 1. května 2027. Belgická známka by se vztahovala na osobní automobily do 3,5 tuny na belgických regionálních silnicích a dálnicích.",
+        "Belgie plánuje zavedení digitální silniční známky od 1. května 2027. Belgická známka by se vztahovala na osobní automobily do 3,5 tuny na belgických regionálních silnicích a dálnicích. Jde stále o zveřejněné regionální plány, nikoli o potvrzenou celostátní belgickou legislativu.",
         "Zahraniční auta by byla zahrnuta. Řidiči z Francie, Nizozemska, Německa a dalších zemí by potřebovali známku pro použití zahrnutých belgických silnic.",
         "Nebyla by to nálepka na čelní sklo. Belgická dálniční známka by byla digitální a vázaná na registrační značku, s kontrolami včetně kamer ANPR.",
         "Podle sazeb zveřejněných vlámskou vládou závisí cena na normě Euro a době platnosti: od €8,10 denně pro vozidla bez emisí a €9 denně pro Euro 4+, až do €90–€125 ročně. Plánovány jsou také 10 dní, 1 měsíc a 2 měsíce.",
@@ -240,22 +246,28 @@ const dictionary: BaseDictionary = {
     timelineTitle: "Klíčová data (podle plánů)",
     timeline: [
       {
-        date: "March 2026",
+        date: "Březen 2026",
         title: "Představení plánů",
         description:
-          "Flámská vláda představila návrh. Schválení Valonskem, Bruselem a Evropskou komisí stále čeká.",
+          "Vlámská vláda představila návrh. Od té doby byly zveřejněny koordinované regionální plány, konečné parlamentní schválení však stále chybí.",
       },
       {
-        date: "1 May 2027",
+        date: "2. dubna 2027",
+        title: "Plánovaný začátek prodeje známek",
+        description:
+          "Zamýšlený začátek online prodeje přes oficiální web nebo autorizovaného partnera podle aktuálně zveřejněných oficiálních informací.",
+      },
+      {
+        date: "1. května 2027",
         title: "Plánované zavedení",
         description:
           "Zamýšlený začátek digitální silniční známky, s výhradou konečného schválení.",
       },
       {
-        date: "1 July 2027",
-        title: "Plánované vymáhání",
+        date: "1. července 2027",
+        title: "Plánované vymáhání — ještě ověřit",
         description:
-          "Zamýšlený konec tolerančního období a začátek pokut, s výhradou konečného schválení.",
+          "Zamýšlený začátek pokut po plánovaném osvětovém období v květnu a červnu, podle vlámských přípravných dokumentů a s výhradou konečného schválení.",
       },
     ],
     faqTitle: "Často kladené otázky",
@@ -427,7 +439,7 @@ const dictionary: BaseDictionary = {
   foreign: {
     title: "Potřebují zahraniční auta belgickou dálniční známku?",
     intro:
-      "Ano, podle současných plánů. Zahraniční osobní automobily budou od 1. května 2027 potřebovat belgickou dálniční známku při používání zahrnutých belgických silnic. Plánovaný systém nerozlišuje mezi belgickými a zahraničními registračními značkami — auto registrované v Nizozemsku, Francii, Německu nebo jiné zemi by mělo vyžadovat stejnou digitální známku jako belgické vozidlo. Konečná pravidla se mohou ještě změnit, dokud nebude systém oficiálně schválen a spuštěn.",
+      "Ano, podle současných plánů. Zahraniční osobní automobily budou od 1. května 2027 potřebovat belgickou dálniční známku při používání zahrnutých belgických silnic. Plánovaný systém nerozlišuje mezi belgickými a zahraničními registračními značkami — auto registrované v Nizozemsku, Francii, Německu nebo jiné zemi by mělo vyžadovat stejnou digitální známku jako belgické vozidlo. Tyto aktuálně zveřejněné regionální plány ještě nejsou potvrzenou celostátní legislativou. Konečná pravidla se mohou ještě změnit, dokud nebude systém oficiálně schválen a spuštěn.",
     sections: [
       {
         id: "eu-rules",
@@ -642,7 +654,8 @@ const dictionary: BaseDictionary = {
     noArticles: "Zatím nejsou publikovány žádné články. Zkuste to brzy znovu.",
   },
   newsletter: {
-    emailPlaceholder: "E-mailová adresa",
+    emailLabel: "E-mailová adresa",
+    emailPlaceholder: "jmeno@priklad.cz",
     consentLabel:
       "Uděluji BelgiumVignette.be souhlas, aby mi poslala jeden e-mail, jakmile bude oficiální nebo autorizovaný prodej belgické silniční známky dostupný. Po odeslání budou mé údaje smazány z aktivních systémů. Souhlas mohu kdykoli odvolat.",
     success: "Děkujeme! Jste přihlášeni k odběru.",

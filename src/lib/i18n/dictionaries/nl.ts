@@ -33,6 +33,7 @@ const dictionary: BaseDictionary = {
     exemptions: "Vrijstellingen",
     fines: "Boetes",
     buy: "Kopen",
+    business: "Zakelijk",
     tolls: "Tol",
     news: "Nieuws & updates",
     privacy: "Privacy",
@@ -95,13 +96,18 @@ const dictionary: BaseDictionary = {
       description:
         "Controleer typische snelwegcorridors van, naar of via België en zie waar een vignet, gepland vignet of trajecttol kan gelden.",
     },
+    business: {
+      title: "Belgisch vignet voor bedrijven en wagenparken | Bulkbestellingen",
+      description:
+        "Belgische wegenvignetten voor uw volledige wagenpark. Registreer uw interesse in bulkbestellingen, centraal wagenparkbeheer, zakelijke facturatie en herinneringen.",
+    },
   },
   common: {
     disclaimer:
       "BelgiumVignette.be is een onafhankelijke informatiesite en is niet verbonden met de Belgische overheid, Vlaanderen, Wallonië of Brussel. Deze website dient uitsluitend ter informatie. De vermelde data, tarieven en voorwaarden kunnen wijzigen. Controleer voor de meest actuele en officiële informatie altijd de websites van de bevoegde Belgische overheden.",
     lastUpdated: "Laatst bijgewerkt",
-    lastUpdatedDate: "4 november 2026",
-    lastUpdatedIso: "2026-11-04",
+    lastUpdatedDate: "24 december 2026",
+    lastUpdatedIso: "2026-12-24",
     readMore: "Lees meer",
     relatedSite: "https://tolls.be/nl",
     relatedSiteLabel: "Tolls.be — onafhankelijke tol-informatie voor België",
@@ -114,7 +120,7 @@ const dictionary: BaseDictionary = {
     officialNotice: {
       title: "Belangrijk: controleer altijd de officiële informatie",
       provisionalNote:
-        "Let op: Het Belgische wegenvignet is nog niet ingevoerd. De geplande startdatum is 1 mei 2027. Alle informatie is onder voorbehoud van definitieve parlementaire goedkeuring. Controleer voor uw reis altijd de actuele informatie op Vlaanderen.be.",
+        "Let op: Het Belgische wegenvignet is nog niet ingevoerd. De geplande startdatum is 1 mei 2027. De data, tarieven en voorwaarden die de Vlaamse overheid en de andere Belgische gewesten momenteel publiceren, zijn geplande regelingen en nog geen bevestigde landelijke wetgeving. Definitieve parlementaire goedkeuring volgt nog. Controleer voor uw reis altijd de actuele officiële gewestelijke informatie.",
       paragraphs: [
         "BelgiumVignette.be is een onafhankelijke informatiesite en is niet verbonden aan de Belgische overheid. Het Belgische wegenvignet is nog in voorbereiding. De genoemde data, tarieven en voorwaarden kunnen wijzigen.",
         "Wij streven naar correcte en actuele informatie, maar kunnen niet garanderen dat alle informatie op ieder moment volledig of actueel is. Controleer vóór uw reis of aankoop altijd de meest recente informatie via de officiële websites van de bevoegde Belgische overheden.",
@@ -146,7 +152,7 @@ const dictionary: BaseDictionary = {
       ctaSecondary: "Ontvang een melding bij start verkoop",
     },
     decisionTree: {
-      title: "Heeft u een vignet nodig?",
+      title: "Kies uw situatie",
       options: [
         { label: "Belgische auto", href: "prices" },
         { label: "Nederlandse auto", href: "foreign", anchor: "netherlands" },
@@ -181,7 +187,7 @@ const dictionary: BaseDictionary = {
     overview: {
       title: "Wegenvignet in België: wat is gepland voor 2027",
       paragraphs: [
-        "België plant vanaf 1 mei 2027 een digitaal wegenvignet. Het Belgische vignet zou gelden voor personenauto's tot 3,5 ton op Belgische gewest- en snelwegen.",
+        "België plant vanaf 1 mei 2027 een digitaal wegenvignet. Het Belgische vignet zou gelden voor personenauto's tot 3,5 ton op Belgische gewest- en snelwegen. Dit blijven gepubliceerde gewestelijke plannen en nog geen bevestigde landelijke Belgische wetgeving.",
         "Ook buitenlandse auto's vallen eronder. Bestuurders uit Nederland, Frankrijk, Duitsland en andere landen zouden een vignet nodig hebben om op de gedekte Belgische wegen te rijden.",
         "Het wordt geen sticker op de voorruit. Het Belgische snelwegvignet zou digitaal zijn en gekoppeld aan de nummerplaat, met controles via onder meer ANPR-camera's.",
         "Volgens de door de Vlaamse overheid gepubliceerde tarieven hangt de prijs af van Euronorm en looptijd: vanaf €8,10 per dag voor emissievrije voertuigen en €9 per dag voor Euro 4+, tot €90–€125 per jaar. Ook 10 dagen, 1 maand en 2 maanden zijn gepland.",
@@ -243,7 +249,13 @@ const dictionary: BaseDictionary = {
         date: "Maart 2026",
         title: "Plannen gepresenteerd",
         description:
-          "Vlaamse regering presenteert vignetvoorstel. Goedkeuring Wallonië, Brussel en Europese Commissie volgt nog.",
+          "De Vlaamse regering presenteert het voorstel. Sindsdien zijn gecoördineerde gewestelijke plannen gepubliceerd, maar definitieve parlementaire goedkeuring volgt nog.",
+      },
+      {
+        date: "2 april 2027",
+        title: "Geplande start van de vignetverkoop",
+        description:
+          "Beoogde start van de onlineverkoop via de officiële website of een erkende partner, volgens de momenteel gepubliceerde officiële informatie.",
       },
       {
         date: "1 mei 2027",
@@ -253,9 +265,9 @@ const dictionary: BaseDictionary = {
       },
       {
         date: "1 juli 2027",
-        title: "Geplande handhaving",
+        title: "Geplande handhaving — nog te verifiëren",
         description:
-          "Beoogde einddatum van de tolerantieperiode en start van boetes, onder voorbehoud van definitieve goedkeuring.",
+          "Beoogde start van boetes na de geplande sensibiliseringsperiode in mei en juni, volgens Vlaamse voorbereidende documenten en onder voorbehoud van definitieve goedkeuring.",
       },
     ],
     faqTitle: "Veelgestelde vragen",
@@ -427,7 +439,7 @@ const dictionary: BaseDictionary = {
   foreign: {
     title: "Hebben buitenlandse auto's een Belgisch vignet nodig?",
     intro:
-      "Ja, volgens de huidige plannen. Buitenlandse personenauto's zullen vanaf 1 mei 2027 een Belgisch vignet nodig hebben bij gebruik van gedekte Belgische wegen. Het geplande systeem maakt geen onderscheid tussen Belgische en buitenlandse kentekens — een auto met Nederlands, Frans, Duits of ander buitenlands kenteken zal naar verwachting hetzelfde digitale vignet nodig hebben als een Belgisch voertuig. Definitieve regels kunnen nog wijzigen tot het systeem officieel is goedgekeurd en ingevoerd.",
+      "Ja, volgens de huidige plannen. Buitenlandse personenauto's zullen vanaf 1 mei 2027 een Belgisch vignet nodig hebben bij gebruik van gedekte Belgische wegen. Het geplande systeem maakt geen onderscheid tussen Belgische en buitenlandse kentekens — een auto met Nederlands, Frans, Duits of ander buitenlands kenteken zal naar verwachting hetzelfde digitale vignet nodig hebben als een Belgisch voertuig. Deze momenteel gepubliceerde gewestelijke plannen zijn nog geen bevestigde landelijke wetgeving. Definitieve regels kunnen nog wijzigen tot het systeem officieel is goedgekeurd en ingevoerd.",
     sections: [
       {
         id: "eu-rules",
@@ -662,7 +674,8 @@ const dictionary: BaseDictionary = {
     noArticles: "Nog geen artikelen gepubliceerd. Kom binnenkort terug.",
   },
   newsletter: {
-    emailPlaceholder: "E-mailadres",
+    emailLabel: "E-mailadres",
+    emailPlaceholder: "naam@voorbeeld.be",
     consentLabel:
       "Ik geef BelgiumVignette.be toestemming om mij één e-mail te sturen zodra de officiële of geautoriseerde verkoop van het Belgische wegenvignet beschikbaar wordt. Na verzending worden mijn gegevens verwijderd uit de actieve systemen. Ik kan mijn toestemming op ieder moment intrekken.",
     success: "Bedankt! U bent ingeschreven.",

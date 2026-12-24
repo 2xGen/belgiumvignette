@@ -33,6 +33,7 @@ const dictionary: BaseDictionary = {
     exemptions: "Zwolnienia",
     fines: "Mandaty",
     buy: "Jak kupić",
+    business: "Dla firm",
     tolls: "Opłaty",
     news: "Aktualności",
     privacy: "Prywatność",
@@ -95,13 +96,18 @@ const dictionary: BaseDictionary = {
       description:
         "Sprawdź typowe korytarze autostradowe do, z lub przez Belgię i zobacz, gdzie obowiązuje winieta, planowana winieta lub opłaty za odcinek.",
     },
+    business: {
+      title: "Belgijska winieta dla firm i flot | Zamówienia zbiorcze",
+      description:
+        "Belgijskie winiety dla całej floty. Zarejestruj zainteresowanie zamówieniami zbiorczymi, centralnym zarządzaniem flotą, fakturowaniem firmowym i przypomnieniami.",
+    },
   },
   common: {
     disclaimer:
       "BelgiumVignette.be to niezależna strona informacyjna i nie jest powiązana z rządem belgijskim, Flandrią, Walonią ani Brukselą. Ta strona służy wyłącznie celom informacyjnym. Podane daty, stawki i warunki mogą ulec zmianie. Najaktualniejsze i oficjalne informacje zawsze sprawdzaj na stronach właściwych belgijskich organów.",
     lastUpdated: "Ostatnia aktualizacja",
-    lastUpdatedDate: "4 listopada 2026",
-    lastUpdatedIso: "2026-11-04",
+    lastUpdatedDate: "24 grudnia 2026",
+    lastUpdatedIso: "2026-12-24",
     readMore: "Czytaj więcej",
     relatedSite: "https://tolls.be/en",
     relatedSiteLabel: "Tolls.be — niezależne informacje o opłatach drogowych w Belgii",
@@ -114,7 +120,7 @@ const dictionary: BaseDictionary = {
     officialNotice: {
       title: "Ważne: zawsze sprawdzaj oficjalne informacje",
       provisionalNote:
-        "Uwaga: Belgijska winieta drogowa nie została jeszcze wprowadzona. Planowana data rozpoczęcia to 1 maja 2027 r. Wszystkie informacje podlegają ostatecznemu zatwierdzeniu parlamentarnemu. Przed podróżą zawsze sprawdzaj aktualne informacje na Vlaanderen.be.",
+        "Uwaga: Belgijska winieta drogowa nie została jeszcze wprowadzona. Planowana data rozpoczęcia to 1 maja 2027 r. Daty, stawki i warunki obecnie publikowane przez rząd flamandzki i pozostałe regiony belgijskie to planowane ustalenia, a nie potwierdzone ogólnokrajowe przepisy belgijskie. Ostateczne zatwierdzenie parlamentarne nadal nie nastąpiło. Przed podróżą zawsze sprawdzaj aktualne oficjalne informacje regionalne.",
       paragraphs: [
         "BelgiumVignette.be jest niezależną stroną informacyjną i nie jest powiązana z rządem Belgii. Belgijska winieta drogowa jest jeszcze w przygotowaniu. Podane daty, stawki i warunki mogą ulec zmianie.",
         "Dokładamy starań, aby informacje były poprawne i aktualne, ale nie możemy zagwarantować, że wszystkie informacje są w każdej chwili kompletne lub aktualne. Przed podróżą lub zakupem zawsze sprawdź najnowsze informacje na oficjalnych stronach właściwych belgijskich władz.",
@@ -146,7 +152,7 @@ const dictionary: BaseDictionary = {
       ctaSecondary: "Powiadom mnie o rozpoczęciu sprzedaży",
     },
     decisionTree: {
-      title: "Czy potrzebujesz winiety?",
+      title: "Wybierz swoją sytuację",
       options: [
         { label: "Samochód belgijski", href: "prices" },
         { label: "Samochód holenderski", href: "foreign", anchor: "netherlands" },
@@ -181,7 +187,7 @@ const dictionary: BaseDictionary = {
     overview: {
       title: "Belgijska winieta drogowa: co jest planowane na 2027",
       paragraphs: [
-        "Belgia planuje wprowadzenie cyfrowej winiety drogowej od 1 maja 2027 r. Belgijska winieta miałaby obowiązywać samochody osobowe do 3,5 tony na belgijskich drogach regionalnych i autostradach.",
+        "Belgia planuje wprowadzenie cyfrowej winiety drogowej od 1 maja 2027 r. Belgijska winieta miałaby obowiązywać samochody osobowe do 3,5 tony na belgijskich drogach regionalnych i autostradach. Są to nadal opublikowane plany regionalne, a nie potwierdzone ogólnokrajowe przepisy belgijskie.",
         "Samochody zagraniczne byłyby objęte. Kierowcy z Francji, Holandii, Niemiec i innych krajów potrzebowaliby winiety, aby korzystać z objętych belgijskich dróg.",
         "Nie byłaby to naklejka na szybę. Belgijska winieta autostradowa byłaby cyfrowa i powiązana z tablicą rejestracyjną, z kontrolami m.in. przez kamery ANPR.",
         "Według stawek opublikowanych przez rząd flamandzki cena zależy od normy Euro i okresu ważności: od €8,10 dziennie dla pojazdów bezemisyjnych i €9 dziennie dla Euro 4+, do €90–€125 rocznie. Planowane są też 10 dni, 1 miesiąc i 2 miesiące.",
@@ -240,22 +246,28 @@ const dictionary: BaseDictionary = {
     timelineTitle: "Kluczowe daty (według planów)",
     timeline: [
       {
-        date: "March 2026",
+        date: "Marzec 2026",
         title: "Przedstawienie planów",
         description:
-          "Rząd flamandzki przedstawia propozycję. Zatwierdzenie przez Walonię, Brukselę i Komisję Europejską wciąż w toku.",
+          "Rząd flamandzki przedstawia propozycję. Od tego czasu opublikowano skoordynowane plany regionalne, ale ostateczne zatwierdzenie parlamentarne nadal nie nastąpiło.",
       },
       {
-        date: "1 May 2027",
+        date: "2 kwietnia 2027",
+        title: "Planowany start sprzedaży winiet",
+        description:
+          "Zamierzony początek sprzedaży internetowej przez oficjalną stronę lub uprawnionego partnera, zgodnie z obecnie opublikowanymi oficjalnymi informacjami.",
+      },
+      {
+        date: "1 maja 2027",
         title: "Planowane wprowadzenie",
         description:
           "Zamierzony start cyfrowej winiety drogowej, z zastrzeżeniem ostatecznego zatwierdzenia.",
       },
       {
-        date: "1 July 2027",
-        title: "Planowane egzekwowanie",
+        date: "1 lipca 2027",
+        title: "Planowane egzekwowanie — do weryfikacji",
         description:
-          "Zamierzony koniec okresu tolerancji i początek mandatów, z zastrzeżeniem ostatecznego zatwierdzenia.",
+          "Zamierzony początek mandatów po planowanym okresie informacyjnym w maju i czerwcu, według flamandzkich dokumentów przygotowawczych i z zastrzeżeniem ostatecznego zatwierdzenia.",
       },
     ],
     faqTitle: "Najczęściej zadawane pytania",
@@ -427,7 +439,7 @@ const dictionary: BaseDictionary = {
   foreign: {
     title: "Czy samochody zagraniczne potrzebują belgijskiej winiety?",
     intro:
-      "Tak, według obecnych planów. Zagraniczne samochody osobowe będą potrzebować belgijskiej winiety od 1 maja 2027 r. podczas korzystania z objętych belgijskich dróg. Planowany system nie rozróżnia tablic rejestracyjnych belgijskich i zagranicznych — samochód zarejestrowany w Holandii, Francji, Niemczech lub innym kraju powinien wymagać tej samej cyfrowej winiety co pojazd belgijski. Ostateczne zasady mogą jeszcze ulec zmianie do oficjalnego zatwierdzenia i uruchomienia systemu.",
+      "Tak, według obecnych planów. Zagraniczne samochody osobowe będą potrzebować belgijskiej winiety od 1 maja 2027 r. podczas korzystania z objętych belgijskich dróg. Planowany system nie rozróżnia tablic rejestracyjnych belgijskich i zagranicznych — samochód zarejestrowany w Holandii, Francji, Niemczech lub innym kraju powinien wymagać tej samej cyfrowej winiety co pojazd belgijski. Te obecnie opublikowane plany regionalne nie stanowią jeszcze potwierdzonych ogólnokrajowych przepisów. Ostateczne zasady mogą jeszcze ulec zmianie do oficjalnego zatwierdzenia i uruchomienia systemu.",
     sections: [
       {
         id: "eu-rules",
@@ -642,7 +654,8 @@ const dictionary: BaseDictionary = {
     noArticles: "Brak opublikowanych artykułów. Sprawdź ponownie wkrótce.",
   },
   newsletter: {
-    emailPlaceholder: "Adres e-mail",
+    emailLabel: "Adres e-mail",
+    emailPlaceholder: "nazwa@przyklad.pl",
     consentLabel:
       "Upoważniam BelgiumVignette.be do wysłania mi jednego e-maila, gdy oficjalna lub autoryzowana sprzedaż belgijskiej winiety drogowej będzie dostępna. Po wysłaniu moje dane zostaną usunięte z aktywnych systemów. Mogę wycofać zgodę w dowolnym momencie.",
     success: "Dziękujemy! Jesteś zapisany/a.",

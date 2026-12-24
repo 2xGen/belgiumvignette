@@ -1,20 +1,7 @@
-import { createClient } from "@supabase/supabase-js";
 import { NextResponse } from "next/server";
 import { isValidLocale } from "@/lib/i18n/config";
 import { CONSENT_POLICY_VERSION } from "@/lib/consent/config";
-
-function getSupabase() {
-  const url = process.env.SUPABASE_URL;
-  const key = process.env.SUPABASE_SERVICE_ROLE_KEY;
-
-  if (!url || !key) {
-    throw new Error("Supabase credentials not configured");
-  }
-
-  return createClient(url, key, {
-    auth: { persistSession: false, autoRefreshToken: false },
-  });
-}
+import { getSupabase } from "@/lib/supabase";
 
 export async function POST(request: Request) {
   try {

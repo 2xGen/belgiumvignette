@@ -6,8 +6,11 @@ import {
   routes,
   getPageKeyFromSlug,
   getLocalizedPath,
+  isPageAvailable,
   type PageKey,
 } from "@/lib/routes";
+import { getBusinessContent } from "@/lib/i18n/business";
+import BusinessLanding from "@/components/business/BusinessLanding";
 import { buildPageMetadata, buildCanonical, getSiteUrl, hreflangCodes } from "@/lib/seo";
 import {
   buildBreadcrumbJsonLd,
@@ -29,6 +32,7 @@ export async function generateStaticParams() {
   const params: { lang: Locale; slug: string }[] = [];
   for (const lang of locales) {
     for (const key of subpageKeys) {
+      if (!isPageAvailable(lang, key)) continue;
       params.push({ lang, slug: routes[key][lang] });
     }
   }
@@ -44,7 +48,7 @@ export async function generateMetadata({
   if (!isValidLocale(lang)) return {};
 
   const pageKey = getPageKeyFromSlug(lang, slug);
-  if (!pageKey) return {};
+  if (!pageKey || !isPageAvailable(lang, pageKey)) return {};
 
   const dict = await getDictionary(lang);
   const meta = dict.meta[pageKey];
@@ -71,6 +75,8 @@ function getFaqsForPage(dict: Awaited<ReturnType<typeof getDictionary>>, pageKey
       return dict.fines.faqs;
     case "buy":
       return dict.buy.faqs;
+    case "business":
+      return getBusinessContent(dict.locale)?.faqs ?? [];
     case "tolls":
       return dict.tolls.faqs;
     case "dailyVignette":
@@ -95,9 +101,42 @@ export default async function Subpage({
   if (!isValidLocale(lang)) notFound();
 
   const pageKey = getPageKeyFromSlug(lang, slug);
-  if (!pageKey) notFound();
+  if (!pageKey || !isPageAvailable(lang, pageKey)) notFound();
 
   const dict = await getDictionary(lang);
+
+  if (pageKey === "business") {
+    const business = getBusinessContent(lang);
+    if (!business) notFound();
+
+    const path = getLocalizedPath(lang, pageKey);
+    const homePath = getLocalizedPath(lang, "home");
+    const siteUrl = getSiteUrl();
+    const canonical = buildCanonical(path);
+    const jsonLd = [
+      buildWebPageJsonLd({
+        name: dict.meta.business.title,
+        description: dict.meta.business.description,
+        url: canonical,
+        dateModified: dict.common.lastUpdatedIso,
+        inLanguage: hreflangCodes[lang],
+        siteUrl,
+      }),
+      buildBreadcrumbJsonLd([
+        { name: dict.nav.home, url: buildCanonical(homePath) },
+        { name: business.hero.title, url: canonical },
+      ]),
+      buildFaqJsonLd(business.faqs),
+    ];
+
+    return (
+      <>
+        <JsonLd data={jsonLd} />
+        <BusinessLanding locale={lang} dict={dict} content={business} />
+      </>
+    );
+  }
+
   const content = getSubpageContent(pageKey, dict);
   if (!content) notFound();
 

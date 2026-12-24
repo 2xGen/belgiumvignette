@@ -33,6 +33,7 @@ const dictionary: BaseDictionary = {
     exemptions: "Exenciones",
     fines: "Multas",
     buy: "Cómo comprar",
+    business: "Empresas",
     tolls: "Peajes",
     news: "Noticias y actualizaciones",
     privacy: "Privacidad",
@@ -95,13 +96,18 @@ const dictionary: BaseDictionary = {
       description:
         "Compruebe corredores de autopista típicos hacia, desde o a través de Bélgica y vea dónde puede aplicar una viñeta, viñeta prevista o peajes por trayecto.",
     },
+    business: {
+      title: "Viñeta belga para empresas y flotas | Pedidos masivos",
+      description:
+        "Viñetas belgas para toda su flota. Registre su interés en pedidos masivos, gestión centralizada, facturación empresarial y recordatorios de renovación.",
+    },
   },
   common: {
     disclaimer:
       "BelgiumVignette.be es un sitio de información independiente y no está vinculado al gobierno belga, Flandes, Valonia ni Bruselas. Este sitio web tiene únicamente fines informativos. Las fechas, tarifas y condiciones mencionadas pueden cambiar. Para la información más actual y oficial, consulte siempre los sitios web de las autoridades belgas competentes.",
     lastUpdated: "Última actualización",
-    lastUpdatedDate: "4 de noviembre de 2026",
-    lastUpdatedIso: "2026-11-04",
+    lastUpdatedDate: "24 de diciembre de 2026",
+    lastUpdatedIso: "2026-12-24",
     readMore: "Leer más",
     relatedSite: "https://tolls.be/en",
     relatedSiteLabel: "Tolls.be — información independiente sobre peajes en Bélgica",
@@ -114,7 +120,7 @@ const dictionary: BaseDictionary = {
     officialNotice: {
       title: "Importante: compruebe siempre la información oficial",
       provisionalNote:
-        "Atención: La viñeta vial belga aún no se ha introducido. La fecha de inicio prevista es el 1 de mayo de 2027. Toda la información está sujeta a la aprobación parlamentaria definitiva. Consulte siempre la información actualizada en Vlaanderen.be antes de viajar.",
+        "Atención: La viñeta vial belga aún no se ha introducido. La fecha de inicio prevista es el 1 de mayo de 2027. Las fechas, tarifas y condiciones publicadas actualmente por el gobierno flamenco y las demás regiones belgas son disposiciones previstas, no una legislación nacional belga ya confirmada. La aprobación parlamentaria definitiva sigue pendiente. Consulte siempre la información oficial regional actualizada antes de viajar.",
       paragraphs: [
         "BelgiumVignette.be es un sitio de información independiente y no está vinculado al gobierno belga. La viñeta vial belga aún está en preparación. Las fechas, tarifas y condiciones mencionadas pueden cambiar.",
         "Nos esforzamos por ofrecer información correcta y actualizada, pero no podemos garantizar que toda la información esté completa o al día en todo momento. Antes de viajar o comprar, compruebe siempre la información más reciente en los sitios web oficiales de las autoridades belgas competentes.",
@@ -146,7 +152,7 @@ const dictionary: BaseDictionary = {
       ctaSecondary: "Reciba aviso cuando abra la venta",
     },
     decisionTree: {
-      title: "¿Necesita una viñeta?",
+      title: "Elija su situación",
       options: [
         { label: "Coche belga", href: "prices" },
         { label: "Coche holandés", href: "foreign", anchor: "netherlands" },
@@ -181,7 +187,7 @@ const dictionary: BaseDictionary = {
     overview: {
       title: "Viñeta vial de Bélgica: qué está previsto para 2027",
       paragraphs: [
-        "Bélgica planea introducir una viñeta vial digital a partir del 1 de mayo de 2027. La viñeta belga se aplicaría a turismos de hasta 3,5 toneladas en carreteras regionales y autopistas belgas.",
+        "Bélgica planea introducir una viñeta vial digital a partir del 1 de mayo de 2027. La viñeta belga se aplicaría a turismos de hasta 3,5 toneladas en carreteras regionales y autopistas belgas. Siguen siendo planes regionales publicados, no una legislación nacional belga ya confirmada.",
         "Los coches extranjeros estarían incluidos. Conductores de Francia, Países Bajos, Alemania y otros países necesitarían una viñeta para usar las carreteras belgas cubiertas.",
         "No sería un adhesivo en el parabrisas. La viñeta de autopista belga sería digital y vinculada a la matrícula, con controles que incluyen cámaras ANPR.",
         "Según las tarifas publicadas por el gobierno flamenco, el precio depende de la norma Euro y la duración: desde €8,10 al día para vehículos cero emisiones y €9 al día para Euro 4+, hasta €90–€125 al año. También están previstos 10 días, 1 mes y 2 meses.",
@@ -240,22 +246,28 @@ const dictionary: BaseDictionary = {
     timelineTitle: "Fechas clave (según los planes)",
     timeline: [
       {
-        date: "March 2026",
+        date: "Marzo de 2026",
         title: "Planes presentados",
         description:
-          "El gobierno flamenco presenta la propuesta. Pendiente la aprobación de Valonia, Bruselas y la Comisión Europea.",
+          "El gobierno flamenco presenta la propuesta. Desde entonces se han publicado planes regionales coordinados, pero la aprobación parlamentaria definitiva sigue pendiente.",
       },
       {
-        date: "1 May 2027",
+        date: "2 de abril de 2027",
+        title: "Inicio previsto de la venta de viñetas",
+        description:
+          "Inicio previsto de la venta en línea a través del sitio oficial o de un socio autorizado, según la información oficial publicada actualmente.",
+      },
+      {
+        date: "1 de mayo de 2027",
         title: "Introducción prevista",
         description:
           "Inicio previsto de la viñeta vial digital, sujeto a la aprobación definitiva.",
       },
       {
-        date: "1 July 2027",
-        title: "Aplicación prevista",
+        date: "1 de julio de 2027",
+        title: "Aplicación prevista — aún por verificar",
         description:
-          "Fin previsto del período de tolerancia e inicio de las multas, sujeto a la aprobación definitiva.",
+          "Inicio previsto de las multas tras el período de sensibilización de mayo y junio, según documentos preparatorios flamencos y sujeto a la aprobación definitiva.",
       },
     ],
     faqTitle: "Preguntas frecuentes",
@@ -427,7 +439,7 @@ const dictionary: BaseDictionary = {
   foreign: {
     title: "¿Necesitan los coches extranjeros una viñeta de Bélgica?",
     intro:
-      "Sí, según los planes actuales. Los turismos matriculados en el extranjero necesitarán una viñeta de Bélgica desde el 1 de mayo de 2027 al utilizar las carreteras belgas cubiertas. El sistema previsto no distingue entre matrículas belgas y extranjeras: un coche matriculado en los Países Bajos, Francia, Alemania u otro país deberá necesitar la misma viñeta digital que un vehículo belga. Las normas definitivas pueden cambiar hasta que el sistema sea aprobado y puesto en marcha oficialmente.",
+      "Sí, según los planes actuales. Los turismos matriculados en el extranjero necesitarán una viñeta de Bélgica desde el 1 de mayo de 2027 al utilizar las carreteras belgas cubiertas. El sistema previsto no distingue entre matrículas belgas y extranjeras: un coche matriculado en los Países Bajos, Francia, Alemania u otro país deberá necesitar la misma viñeta digital que un vehículo belga. Estos planes regionales publicados actualmente no constituyen todavía una legislación nacional confirmada. Las normas definitivas pueden cambiar hasta que el sistema sea aprobado y puesto en marcha oficialmente.",
     sections: [
       {
         id: "eu-rules",
@@ -642,7 +654,8 @@ const dictionary: BaseDictionary = {
     noArticles: "Aún no hay artículos publicados. Vuelva pronto.",
   },
   newsletter: {
-    emailPlaceholder: "Dirección de correo electrónico",
+    emailLabel: "Dirección de correo electrónico",
+    emailPlaceholder: "nombre@ejemplo.com",
     consentLabel:
       "Autorizo a BelgiumVignette.be a enviarme un único correo electrónico cuando la venta oficial o autorizada de la viñeta vial belga esté disponible. Tras el envío, mis datos se eliminarán de los sistemas activos. Puedo retirar mi consentimiento en cualquier momento.",
     success: "¡Gracias! Está suscrito.",

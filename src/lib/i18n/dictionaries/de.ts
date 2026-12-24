@@ -33,6 +33,7 @@ const dictionary: BaseDictionary = {
     exemptions: "Befreiungen",
     fines: "Bußgelder",
     buy: "Kaufen",
+    business: "Geschäftskunden",
     tolls: "Maut",
     news: "Nachrichten & Updates",
     privacy: "Datenschutz",
@@ -95,13 +96,18 @@ const dictionary: BaseDictionary = {
       description:
         "Prüfen Sie typische Autobahnkorridore nach, aus oder durch Belgien und sehen Sie, wo eine Vignette, geplante Vignette oder streckenbezogene Maut gelten kann.",
     },
+    business: {
+      title: "Belgische Vignette für Unternehmen und Fuhrparks | Sammelbestellungen",
+      description:
+        "Belgische Vignetten für Ihren gesamten Fuhrpark. Registrieren Sie Ihr Interesse an Sammelbestellungen, zentraler Fuhrparkverwaltung, Geschäftsrechnungen und Erinnerungen.",
+    },
   },
   common: {
     disclaimer:
       "BelgiumVignette.be ist eine unabhängige Informationswebsite und nicht mit der belgischen Regierung, Flandern, der Wallonie oder Brüssel verbunden. Diese Website dient ausschließlich der Information. Die genannten Daten, Tarife und Bedingungen können sich ändern. Prüfen Sie für die aktuellsten und offiziellen Informationen stets die Websites der zuständigen belgischen Behörden.",
     lastUpdated: "Zuletzt aktualisiert",
-    lastUpdatedDate: "4. November 2026",
-    lastUpdatedIso: "2026-11-04",
+    lastUpdatedDate: "24. Dezember 2026",
+    lastUpdatedIso: "2026-12-24",
     readMore: "Mehr erfahren",
     relatedSite: "https://tolls.be/de",
     relatedSiteLabel: "Tolls.be — unabhängige Maut-Informationen für Belgien",
@@ -114,7 +120,7 @@ const dictionary: BaseDictionary = {
     officialNotice: {
       title: "Wichtig: Prüfen Sie stets die offiziellen Informationen",
       provisionalNote:
-        "Achtung: Die belgische Straßenvignette ist noch nicht eingeführt. Das geplante Startdatum ist der 1. Mai 2027. Alle Informationen stehen unter dem Vorbehalt der endgültigen parlamentarischen Genehmigung. Prüfen Sie vor Ihrer Reise stets die aktuellen Informationen auf Vlaanderen.be.",
+        "Achtung: Die belgische Straßenvignette ist noch nicht eingeführt. Das geplante Startdatum ist der 1. Mai 2027. Die derzeit von der flämischen Regierung und den anderen belgischen Regionen veröffentlichten Daten, Tarife und Bedingungen sind geplante Regelungen und noch keine bestätigte landesweite belgische Gesetzgebung. Die endgültige parlamentarische Genehmigung steht noch aus. Prüfen Sie vor Ihrer Reise stets die aktuellen offiziellen regionalen Informationen.",
       paragraphs: [
         "BelgiumVignette.be ist eine unabhängige Informationswebsite und nicht mit der belgischen Regierung verbunden. Die belgische Straßenvignette befindet sich noch in Vorbereitung. Die genannten Daten, Tarife und Bedingungen können sich ändern.",
         "Wir bemühen uns um korrekte und aktuelle Informationen, können jedoch nicht garantieren, dass alle Angaben jederzeit vollständig oder aktuell sind. Prüfen Sie vor Ihrer Reise oder einem Kauf stets die neuesten Informationen auf den offiziellen Websites der zuständigen belgischen Behörden.",
@@ -146,7 +152,7 @@ const dictionary: BaseDictionary = {
       ctaSecondary: "Benachrichtigung bei Verkaufsstart",
     },
     decisionTree: {
-      title: "Brauchen Sie eine Vignette?",
+      title: "Wählen Sie Ihre Situation",
       options: [
         { label: "Belgisches Auto", href: "prices" },
         { label: "Niederländisches Auto", href: "foreign", anchor: "netherlands" },
@@ -181,7 +187,7 @@ const dictionary: BaseDictionary = {
     overview: {
       title: "Straßenvignette in Belgien: was für 2027 geplant ist",
       paragraphs: [
-        "Belgien plant ab dem 1. Mai 2027 eine digitale Straßenvignette. Die belgische Vignette würde für Pkw bis 3,5 Tonnen auf belgischen Regional- und Autobahnen gelten.",
+        "Belgien plant ab dem 1. Mai 2027 eine digitale Straßenvignette. Die belgische Vignette würde für Pkw bis 3,5 Tonnen auf belgischen Regional- und Autobahnen gelten. Dies bleiben veröffentlichte regionale Pläne und noch keine bestätigte landesweite belgische Gesetzgebung.",
         "Auch ausländische Autos wären betroffen. Fahrer aus Frankreich, den Niederlanden, Deutschland und anderen Ländern bräuchten eine Vignette für die betroffenen belgischen Straßen.",
         "Es wäre kein Aufkleber an der Windschutzscheibe. Die belgische Autobahnvignette wäre digital und an das Kennzeichen gebunden, mit Kontrollen unter anderem durch ANPR-Kameras.",
         "Nach den von der flämischen Regierung veröffentlichten Tarifen hängt der Preis von Euro-Norm und Laufzeit ab: ab 8,10 € pro Tag für emissionsfreie Fahrzeuge und 9 € pro Tag für Euro 4+, bis 90–125 € pro Jahr. Auch 10 Tage, 1 Monat und 2 Monate sind geplant.",
@@ -243,7 +249,13 @@ const dictionary: BaseDictionary = {
         date: "März 2026",
         title: "Pläne vorgestellt",
         description:
-          "Flämische Regierung präsentiert Vorschlag. Zustimmung Wallonie, Brüssel und EU-Kommission ausstehend.",
+          "Die flämische Regierung stellt den Vorschlag vor. Seitdem wurden koordinierte regionale Pläne veröffentlicht, die endgültige parlamentarische Genehmigung steht jedoch noch aus.",
+      },
+      {
+        date: "2. April 2027",
+        title: "Geplanter Verkaufsstart der Vignetten",
+        description:
+          "Beabsichtigter Beginn des Online-Verkaufs über die offizielle Website oder einen anerkannten Partner, laut derzeit veröffentlichten offiziellen Angaben.",
       },
       {
         date: "1. Mai 2027",
@@ -253,9 +265,9 @@ const dictionary: BaseDictionary = {
       },
       {
         date: "1. Juli 2027",
-        title: "Geplante Durchsetzung",
+        title: "Geplante Durchsetzung — noch zu prüfen",
         description:
-          "Beabsichtigtes Ende der Übergangsfrist und Beginn der Bußgelder, vorbehaltlich der endgültigen Genehmigung.",
+          "Beabsichtigter Beginn der Bußgelder nach der geplanten Sensibilisierungsphase im Mai und Juni, laut flämischen Vorbereitungsunterlagen und vorbehaltlich der endgültigen Genehmigung.",
       },
     ],
     faqTitle: "Häufige Fragen",
@@ -427,7 +439,7 @@ const dictionary: BaseDictionary = {
   foreign: {
     title: "Brauchen ausländische Autos eine Vignette für Belgien?",
     intro:
-      "Ja, laut den aktuellen Plänen. Ausländische Personenkraftwagen werden ab dem 1. Mai 2027 eine Vignette für Belgien benötigen, wenn sie erfasste belgische Straßen nutzen. Das geplante System unterscheidet nicht zwischen belgischen und ausländischen Kennzeichen — ein in den Niederlanden, Frankreich, Deutschland oder einem anderen Land zugelassenes Auto soll dieselbe digitale Vignette benötigen wie ein belgisches Fahrzeug. Die endgültigen Regeln können sich bis zur offiziellen Genehmigung und Einführung des Systems noch ändern.",
+      "Ja, laut den aktuellen Plänen. Ausländische Personenkraftwagen werden ab dem 1. Mai 2027 eine Vignette für Belgien benötigen, wenn sie erfasste belgische Straßen nutzen. Das geplante System unterscheidet nicht zwischen belgischen und ausländischen Kennzeichen — ein in den Niederlanden, Frankreich, Deutschland oder einem anderen Land zugelassenes Auto soll dieselbe digitale Vignette benötigen wie ein belgisches Fahrzeug. Diese derzeit veröffentlichten regionalen Pläne sind noch keine bestätigte landesweite Gesetzgebung. Die endgültigen Regeln können sich bis zur offiziellen Genehmigung und Einführung des Systems noch ändern.",
     sections: [
       {
         id: "eu-rules",
@@ -642,7 +654,8 @@ const dictionary: BaseDictionary = {
     noArticles: "Noch keine Artikel veröffentlicht. Schauen Sie bald wieder vorbei.",
   },
   newsletter: {
-    emailPlaceholder: "E-Mail-Adresse",
+    emailLabel: "E-Mail-Adresse",
+    emailPlaceholder: "name@beispiel.de",
     consentLabel: "Ich erteile BelgiumVignette.be die Erlaubnis, mir eine E-Mail zu senden, sobald der offizielle oder autorisierte Verkauf der belgischen Straßenvignette verfügbar wird. Nach dem Versand werden meine Daten aus den aktiven Systemen gelöscht. Ich kann meine Einwilligung jederzeit widerrufen.",
     success: "Danke! Sie sind angemeldet.",
     error: "Etwas ist schiefgelaufen. Bitte erneut versuchen.",

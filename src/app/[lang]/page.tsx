@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
-import { locales, type Locale, isValidLocale } from "@/lib/i18n/config";
+import { locales, isValidLocale } from "@/lib/i18n/config";
 import { getDictionary } from "@/lib/i18n/get-dictionary";
 import { getLocalizedPath } from "@/lib/routes";
 import { buildPageMetadata, buildCanonical, getSiteUrl } from "@/lib/seo";
@@ -22,6 +22,9 @@ import Newsletter from "@/components/sections/Newsletter";
 import Sources from "@/components/sections/Sources";
 import LatestNews from "@/components/sections/LatestNews";
 import OfficialNotice from "@/components/OfficialNotice";
+import BusinessHomeSection from "@/components/business/BusinessHomeSection";
+import HomeOfficialNotice from "@/components/home/HomeOfficialNotice";
+import HomeKeyFacts from "@/components/home/HomeKeyFacts";
 
 export async function generateStaticParams() {
   return locales.map((lang) => ({ lang }));
@@ -57,6 +60,7 @@ export default async function HomePage({
   const dict = await getDictionary(lang);
   const path = getLocalizedPath(lang, "home");
   const siteUrl = getSiteUrl();
+  const isEnglishHome = lang === "en";
 
   const jsonLd = [
     buildWebsiteJsonLd({
@@ -81,24 +85,26 @@ export default async function HomePage({
       <JsonLd data={jsonLd} />
 
       <section className="hero-band">
-        <div className="page-wrap py-12 sm:py-16 lg:py-20">
-          <div className="grid items-start gap-10 lg:grid-cols-[1.05fr_0.95fr] lg:gap-12">
-            <div>
+        <div className="page-wrap py-12 sm:py-16 lg:py-[4.5rem]">
+          <div className="grid items-start gap-10 lg:grid-cols-[1.08fr_0.92fr] lg:gap-14">
+            <div className="min-w-0">
               <p className="eyebrow animate-rise text-accent">
                 <span className="eyebrow-dot" aria-hidden />
                 {dict.home.hero.eyebrow}
               </p>
 
               <h1
-                className="animate-rise animate-rise-delay-1 mt-5 max-w-xl font-[family-name:var(--font-display)] text-3xl font-extrabold tracking-tight sm:text-4xl lg:text-[2.75rem] lg:leading-[1.15]"
+                className="animate-rise animate-rise-delay-1 mt-5 max-w-xl font-[family-name:var(--font-display)] text-[2rem] font-extrabold tracking-tight sm:text-4xl lg:text-[2.65rem] lg:leading-[1.12]"
                 style={{ color: "#ffffff" }}
               >
                 {dict.home.hero.title}
               </h1>
 
-              <p className="animate-rise animate-rise-delay-2 mt-5 max-w-xl text-base leading-relaxed text-white/75 sm:text-lg">
+              <p className="animate-rise animate-rise-delay-2 mt-5 max-w-xl text-base leading-relaxed text-white/80 sm:text-lg sm:leading-relaxed">
                 {dict.home.hero.subtitle}
               </p>
+
+              {isEnglishHome ? <HomeKeyFacts locale={lang} /> : null}
 
               <div className="animate-rise animate-rise-delay-3 mt-8">
                 <Link href={getLocalizedPath(lang, "foreign")} className="btn-primary">
@@ -106,8 +112,8 @@ export default async function HomePage({
                 </Link>
               </div>
 
-              <div className="animate-rise animate-rise-delay-3 mt-8">
-                <p className="text-sm font-semibold text-white/80">
+              <div className="animate-rise animate-rise-delay-3 mt-8 rounded-2xl border border-white/15 bg-white/[0.06] p-4 sm:p-5">
+                <p className="text-sm font-semibold text-white">
                   {dict.home.decisionTree.title}
                 </p>
                 <ul className="mt-3 flex flex-wrap gap-2">
@@ -119,7 +125,7 @@ export default async function HomePage({
                       <li key={option.label}>
                         <Link
                           href={href}
-                          className="inline-flex rounded-full border border-white/25 bg-white/5 px-3.5 py-2 text-sm font-semibold text-white no-underline transition hover:border-accent hover:bg-accent hover:text-ink hover:no-underline"
+                          className="inline-flex rounded-full border border-white/25 bg-white/10 px-3.5 py-2 text-sm font-semibold text-white no-underline transition hover:border-accent hover:bg-accent hover:text-ink hover:no-underline"
                         >
                           {option.label}
                         </Link>
@@ -136,7 +142,13 @@ export default async function HomePage({
       </section>
 
       <div className="page-wrap py-10 sm:py-14">
-        <OfficialNotice dict={dict} className="mb-10" />
+        {isEnglishHome ? (
+          <HomeOfficialNotice dict={dict} />
+        ) : (
+          <OfficialNotice dict={dict} className="mb-10" />
+        )}
+
+        <BusinessHomeSection locale={lang} />
 
         <HomeOverview
           title={dict.home.overview.title}
@@ -151,30 +163,20 @@ export default async function HomePage({
 
         <HomeIntentSections sections={dict.home.intentSections} locale={lang} />
 
-        <section className="py-12">
-          <div className="mb-8 max-w-4xl">
+        <section className="py-10 sm:py-12">
+          <div className="mb-8 max-w-3xl">
             <h2 className="section-heading">{dict.home.pricingTitle}</h2>
             {dict.home.pricingParagraphs.map((paragraph) => (
               <p key={paragraph.slice(0, 48)} className="mt-3 text-text-muted">
                 {paragraph}
               </p>
             ))}
-            <p className="mt-4">
-              <Link
-                href={getLocalizedPath(lang, "prices")}
-                className="text-sm font-bold text-ink no-underline hover:text-accent-deep hover:underline"
-              >
-                {dict.home.pricingLinkLabel} →
-              </Link>
-            </p>
           </div>
-          <div className="panel-muted p-5 sm:p-6">
-            <h3 className="mb-4 font-[family-name:var(--font-display)] text-lg font-bold text-ink">
-              {dict.home.pricingMatrixTitle}
-            </h3>
+          <div className="rounded-[14px] border border-border-light bg-bg-surface p-4 sm:p-6">
             <RateMatrixTable
               matrix={dict.home.rateMatrix}
               caption={dict.home.pricingMatrixTitle}
+              locale={lang}
             />
             <p className="mt-4 text-sm text-text-muted">{dict.home.pricingNote}</p>
             <p className="mt-4">
@@ -192,7 +194,9 @@ export default async function HomePage({
         <LatestNews locale={lang} dict={dict} />
         <FAQ title={dict.home.faqTitle} items={dict.home.faqs} />
 
-        <p className="mt-10 notice-box max-w-3xl text-sm">{dict.common.disclaimer}</p>
+        {isEnglishHome ? null : (
+          <p className="mt-10 notice-box max-w-3xl text-sm">{dict.common.disclaimer}</p>
+        )}
 
         <Sources
           title={dict.home.sourcesTitle}

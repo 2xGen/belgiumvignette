@@ -21,7 +21,7 @@ export default function LanguageSwitcher({
         </span>
       </summary>
       <ul
-        className="absolute right-0 z-20 mt-2 min-w-[11rem] overflow-hidden rounded-xl border border-border bg-bg-surface py-1 shadow-[var(--shadow-lift)]"
+        className="absolute right-0 z-30 mt-2 max-h-[min(24rem,70vh)] min-w-[11rem] overflow-y-auto rounded-xl border border-border bg-bg-surface py-1 shadow-[var(--shadow-lift)]"
         role="list"
       >
         {locales.map((locale) => (

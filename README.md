@@ -7,7 +7,7 @@ Independent information site about Belgium's planned digital road vignette (from
 - Next.js 16 (App Router)
 - TypeScript
 - Tailwind CSS v4
-- Supabase (newsletter)
+- Supabase (newsletter and business leads)
 - Vercel Analytics (consent-gated)
 
 ## Languages
@@ -34,6 +34,8 @@ Open [http://localhost:3000](http://localhost:3000) — redirects to `/nl`.
 |---|---|
 | `SUPABASE_URL` | Supabase project URL |
 | `SUPABASE_SERVICE_ROLE_KEY` | Service role key (server-side only) |
+| `RESEND_API_KEY` | Optional. Sends business-lead notification and confirmation emails |
+| `RESEND_FROM_EMAIL` | Optional. Verified Resend from-address, required if `RESEND_API_KEY` is set |
 | `NEXT_PUBLIC_SITE_URL` | Canonical site URL, e.g. `https://belgiumvignette.be` |
 | `NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION` | Google Search Console HTML tag (content value) |
 | `NEXT_PUBLIC_BING_SITE_VERIFICATION` | Bing Webmaster Tools meta tag (content value) |
@@ -57,7 +59,8 @@ Open [http://localhost:3000](http://localhost:3000) — redirects to `/nl`.
 
 1. Create a Supabase project (or reuse an existing one).
 2. Run `supabase/schema.sql` in the SQL editor.
-3. Add `SUPABASE_URL` and `SUPABASE_SERVICE_ROLE_KEY` to `.env.local` and Vercel.
+3. Run `supabase/business_leads.sql` in the SQL editor for the B2B interest form.
+4. Add `SUPABASE_URL` and `SUPABASE_SERVICE_ROLE_KEY` to `.env.local` and Vercel. Optionally add `RESEND_API_KEY` and `RESEND_FROM_EMAIL` to send business-lead emails.
 
 ## Deploy on Vercel
 

@@ -25,6 +25,19 @@ export const RATE_VALUES = {
   },
 } as const;
 
+export function formatRateAmount(value: string, locale: string): string {
+  const numeric = Number(value.replace("€", "").replace(",", "."));
+  if (Number.isNaN(numeric)) return value;
+
+  const fractionDigits = Number.isInteger(numeric) ? 0 : 2;
+  const formatted = new Intl.NumberFormat(locale === "en" ? "en-GB" : locale, {
+    minimumFractionDigits: fractionDigits,
+    maximumFractionDigits: 2,
+  }).format(numeric);
+
+  return `€${formatted}`;
+}
+
 export function buildRateMatrix(labels: {
   vehicleHeader: string;
   dayHeader: string;

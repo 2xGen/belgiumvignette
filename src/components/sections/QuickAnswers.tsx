@@ -13,10 +13,10 @@ export default function QuickAnswers({
   readMore: string;
 }) {
   return (
-    <section className="py-12">
+    <section className="py-10 sm:py-12">
       <div className="grid gap-4 sm:grid-cols-3">
         {items.map((item, index) => (
-          <article key={item.title} className="panel-muted p-6">
+          <article key={item.title} className="rounded-[14px] border border-border-light bg-bg-surface p-5 sm:p-6">
             <div className="flex items-start justify-between gap-3">
               <h2 className="font-[family-name:var(--font-display)] text-lg font-bold tracking-tight text-ink">
                 {item.title}

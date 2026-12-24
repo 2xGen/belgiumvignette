@@ -347,6 +347,7 @@ export interface Dictionary {
     noArticles: string;
   };
   newsletter: {
+    emailLabel: string;
     emailPlaceholder: string;
     consentLabel: string;
     success: string;

@@ -1,7 +1,11 @@
 import type { Locale } from "@/lib/i18n/config";
 import { locales } from "@/lib/i18n/config";
 import type { PageKey } from "@/lib/routes";
-import { getAlternatePaths, getArticleAlternatePaths } from "@/lib/routes";
+import {
+  getAlternatePaths,
+  getArticleAlternatePaths,
+  getAvailableLocales,
+} from "@/lib/routes";
 import type { Article } from "@/lib/content/articles/types";
 
 const SITE_URL =
@@ -47,13 +51,17 @@ export function buildCanonical(path: string): string {
 
 export function buildHreflangLanguages(pageKey: PageKey): Record<string, string> {
   const paths = getAlternatePaths(pageKey);
+  const available = getAvailableLocales(pageKey);
   const languages: Record<string, string> = {};
 
-  for (const locale of locales) {
+  for (const locale of available) {
     languages[hreflangCodes[locale]] = buildCanonical(paths[locale]);
   }
 
-  languages["x-default"] = buildCanonical(paths.nl);
+  const fallback = available.includes("nl") ? "nl" : available[0];
+  if (fallback) {
+    languages["x-default"] = buildCanonical(paths[fallback]);
+  }
 
   return languages;
 }
@@ -142,7 +150,7 @@ export function buildPageMetadata({
   const canonical = buildCanonical(path);
   const languages = buildHreflangLanguages(pageKey);
   const ogLocale = openGraphLocales[locale];
-  const alternateLocales = locales
+  const alternateLocales = getAvailableLocales(pageKey)
     .filter((l) => l !== locale)
     .map((l) => openGraphLocales[l]);
 

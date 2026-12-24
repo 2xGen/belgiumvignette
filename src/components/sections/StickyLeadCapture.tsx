@@ -2,9 +2,10 @@
 
 import { useEffect, useId, useState } from "react";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import type { Locale } from "@/lib/i18n/config";
 import type { Dictionary } from "@/lib/i18n/types";
-import { getLocalizedPath } from "@/lib/routes";
+import { getLocalizedPath, getPageKeyFromSlug } from "@/lib/routes";
 
 const DISMISS_KEY = "bv-lead-sticky-dismissed";
 const SUBSCRIBED_KEY = "bv-newsletter-subscribed";
@@ -24,7 +25,10 @@ export default function StickyLeadCapture({
     "idle",
   );
   const inputId = useId();
+  const pathname = usePathname();
   const copy = dict.newsletter.intents.buy;
+  const slug = pathname.split("/").filter(Boolean)[1];
+  const hideOnBusiness = slug ? getPageKeyFromSlug(locale, slug) === "business" : false;
 
   useEffect(() => {
     try {
@@ -81,7 +85,7 @@ export default function StickyLeadCapture({
     }
   }
 
-  if (!visible) return null;
+  if (!visible || hideOnBusiness) return null;
 
   return (
     <div className="pointer-events-none fixed inset-x-0 bottom-0 z-40 flex justify-center p-3 sm:p-4">
@@ -147,7 +151,7 @@ export default function StickyLeadCapture({
                 >
                   <div className="space-y-3 sm:col-span-2">
                     <label htmlFor={inputId} className="sr-only">
-                      {dict.newsletter.emailPlaceholder}
+                      {dict.newsletter.emailLabel}
                     </label>
                     <input
                       id={inputId}

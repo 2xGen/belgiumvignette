@@ -101,3 +101,5 @@ comment on view public.belgium_vignette_subscribers_active is
 -- update public.belgium_vignette_subscribers
 -- set unsubscribed_at = now()
 -- where email = 'user@example.com';
+
+-- Business leads are stored separately. See supabase/business_leads.sql.

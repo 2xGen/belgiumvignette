@@ -33,6 +33,7 @@ const dictionary: BaseDictionary = {
     exemptions: "Exemptions",
     fines: "Amendes",
     buy: "Acheter",
+    business: "Entreprises",
     tolls: "Péages",
     news: "Actualités & mises à jour",
     privacy: "Confidentialité",
@@ -95,13 +96,18 @@ const dictionary: BaseDictionary = {
       description:
         "Vérifiez les corridors autoroutiers typiques vers, depuis ou via la Belgique et voyez où une vignette, une vignette prévue ou des péages par trajet s'appliquent.",
     },
+    business: {
+      title: "Vignette belge pour entreprises et flottes | Commandes groupées",
+      description:
+        "Vignettes routières belges pour toute votre flotte. Enregistrez votre intérêt pour les commandes groupées, la gestion centralisée, la facturation professionnelle et les rappels.",
+    },
   },
   common: {
     disclaimer:
       "BelgiumVignette.be est un site d'information indépendant et n'est pas lié au gouvernement belge, à la Flandre, à la Wallonie ou à Bruxelles. Ce site a un but purement informatif. Les dates, tarifs et conditions mentionnés peuvent changer. Pour les informations les plus récentes et officielles, consultez toujours les sites des autorités belges compétentes.",
     lastUpdated: "Dernière mise à jour",
-    lastUpdatedDate: "4 novembre 2026",
-    lastUpdatedIso: "2026-11-04",
+    lastUpdatedDate: "24 décembre 2026",
+    lastUpdatedIso: "2026-12-24",
     readMore: "En savoir plus",
     relatedSite: "https://tolls.be/fr",
     relatedSiteLabel: "Tolls.be — informations indépendantes sur les péages en Belgique",
@@ -114,7 +120,7 @@ const dictionary: BaseDictionary = {
     officialNotice: {
       title: "Important : vérifiez toujours les informations officielles",
       provisionalNote:
-        "Attention : La vignette routière belge n'est pas encore en vigueur. La date de début prévue est le 1er mai 2027. Toutes les informations restent sous réserve d'une approbation parlementaire définitive. Vérifiez toujours les informations à jour sur Vlaanderen.be avant votre voyage.",
+        "Attention : La vignette routière belge n'est pas encore en vigueur. La date de début prévue est le 1er mai 2027. Les dates, tarifs et conditions actuellement publiés par le gouvernement flamand et les autres Régions belges sont des dispositions prévues, et non une législation nationale belge déjà confirmée. L'approbation parlementaire définitive est toujours attendue. Vérifiez toujours les informations officielles régionales à jour avant votre voyage.",
       paragraphs: [
         "BelgiumVignette.be est un site d'information indépendant et n'est pas lié au gouvernement belge. La vignette routière belge est encore en préparation. Les dates, tarifs et conditions mentionnés peuvent changer.",
         "Nous nous efforçons de fournir des informations correctes et à jour, mais nous ne pouvons pas garantir que toutes les informations sont complètes ou actuelles à tout moment. Avant votre voyage ou un achat, vérifiez toujours les informations les plus récentes sur les sites officiels des autorités belges compétentes.",
@@ -146,7 +152,7 @@ const dictionary: BaseDictionary = {
       ctaSecondary: "Soyez averti à l'ouverture des ventes",
     },
     decisionTree: {
-      title: "Avez-vous besoin d'une vignette ?",
+      title: "Choisissez votre situation",
       options: [
         { label: "Voiture belge", href: "prices" },
         { label: "Voiture néerlandaise", href: "foreign", anchor: "netherlands" },
@@ -181,7 +187,7 @@ const dictionary: BaseDictionary = {
     overview: {
       title: "Vignette routière en Belgique : ce qui est prévu pour 2027",
       paragraphs: [
-        "La Belgique prévoit d'introduire une vignette routière numérique à partir du 1er mai 2027. La vignette belge concernerait les voitures particulières jusqu'à 3,5 tonnes circulant sur les voiries régionales et autoroutes belges.",
+        "La Belgique prévoit d'introduire une vignette routière numérique à partir du 1er mai 2027. La vignette belge concernerait les voitures particulières jusqu'à 3,5 tonnes circulant sur les voiries régionales et autoroutes belges. Il s'agit encore de plans régionaux publiés, et non d'une législation nationale belge déjà confirmée.",
         "Le système concernerait aussi les voitures étrangères. Les automobilistes français, néerlandais, allemands et les autres conducteurs étrangers devraient donc acheter une vignette pour circuler sur les routes concernées en Belgique.",
         "Il ne s'agirait pas d'un autocollant à placer sur le pare-brise. La vignette autoroutière belge serait numérique et liée à la plaque d'immatriculation, avec des contrôles notamment effectués par caméras ANPR.",
         "Selon les tarifs publiés par les autorités flamandes, le prix dépend de la norme Euro et de la durée : dès 8,10 € par jour pour les véhicules zéro émission et 9 € par jour pour Euro 4+, jusqu'à 90–125 € par an. Des options de 10 jours, 1 mois et 2 mois sont également prévues.",
@@ -243,7 +249,13 @@ const dictionary: BaseDictionary = {
         date: "Mars 2026",
         title: "Plans présentés",
         description:
-          "Le gouvernement flamand présente sa proposition. Approbation wallonne, bruxelloise et de la Commission européenne en attente.",
+          "Le gouvernement flamand présente la proposition. Des plans régionaux coordonnés ont depuis été publiés, mais l'approbation parlementaire définitive est toujours attendue.",
+      },
+      {
+        date: "2 avril 2027",
+        title: "Début prévu de la vente des vignettes",
+        description:
+          "Début prévu de la vente en ligne via le site officiel ou un partenaire agréé, selon les informations officielles actuellement publiées.",
       },
       {
         date: "1er mai 2027",
@@ -253,9 +265,9 @@ const dictionary: BaseDictionary = {
       },
       {
         date: "1er juillet 2027",
-        title: "Contrôles et amendes prévus",
+        title: "Contrôles et amendes prévus — encore à vérifier",
         description:
-          "Fin prévue de la période de tolérance et début des amendes, sous réserve d'approbation définitive.",
+          "Début prévu des amendes après la période de sensibilisation de mai et juin, selon les documents préparatoires flamands et sous réserve d'approbation définitive.",
       },
     ],
     faqTitle: "Questions fréquentes",
@@ -427,7 +439,7 @@ const dictionary: BaseDictionary = {
   foreign: {
     title: "Les voitures étrangères ont-elles besoin d'une vignette belge ?",
     intro:
-      "Oui, selon les plans actuels. Les voitures de tourisme immatriculées à l'étranger auront besoin d'une vignette belge dès le 1er mai 2027 lorsqu'elles empruntent les routes belges couvertes. Le système prévu ne distingue pas les plaques belges des plaques étrangères — une voiture immatriculée aux Pays-Bas, en France, en Allemagne ou dans un autre pays devrait nécessiter la même vignette numérique qu'un véhicule belge. Les règles définitives pourront encore évoluer jusqu'à l'approbation et le lancement officiels du système.",
+      "Oui, selon les plans actuels. Les voitures de tourisme immatriculées à l'étranger auront besoin d'une vignette belge dès le 1er mai 2027 lorsqu'elles empruntent les routes belges couvertes. Le système prévu ne distingue pas les plaques belges des plaques étrangères — une voiture immatriculée aux Pays-Bas, en France, en Allemagne ou dans un autre pays devrait nécessiter la même vignette numérique qu'un véhicule belge. Ces plans régionaux actuellement publiés ne constituent pas encore une législation nationale confirmée. Les règles définitives pourront encore évoluer jusqu'à l'approbation et le lancement officiels du système.",
     sections: [
       {
         id: "eu-rules",
@@ -651,7 +663,8 @@ const dictionary: BaseDictionary = {
     noArticles: "Aucun article publié pour l'instant. Revenez bientôt.",
   },
   newsletter: {
-    emailPlaceholder: "Adresse e-mail",
+    emailLabel: "Adresse e-mail",
+    emailPlaceholder: "nom@exemple.com",
     consentLabel:
       "J'autorise BelgiumVignette.be à m'envoyer un seul e-mail dès que la vente officielle ou autorisée de la vignette routière belge sera disponible. Après l'envoi, mes données seront supprimées des systèmes actifs. Je peux retirer mon consentement à tout moment.",
     success: "Merci ! Vous êtes inscrit.",

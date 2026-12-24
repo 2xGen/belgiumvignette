@@ -1,6 +1,6 @@
 import type { Locale } from "@/lib/i18n/config";
 import type { Dictionary } from "@/lib/i18n/types";
-import { getLocalizedPath, mainNavPageKeys } from "@/lib/routes";
+import { getLocalizedPath, isPageAvailable, mainNavPageKeys } from "@/lib/routes";
 import LanguageSwitcher from "@/components/layout/LanguageSwitcher";
 import { BrandLink } from "@/components/brand/BrandMark";
 import Link from "next/link";
@@ -12,17 +12,21 @@ export default function Header({
   locale: Locale;
   dict: Dictionary;
 }) {
-  const navItems = mainNavPageKeys;
+  const navItems = mainNavPageKeys.filter((key) => isPageAvailable(locale, key));
 
   return (
     <header className="sticky top-0 z-50 border-b border-border/80 bg-bg-header/90 backdrop-blur-md">
-      <div className="site-wrap flex flex-wrap items-center justify-between gap-4 py-3.5">
-        <BrandLink
-          href={getLocalizedPath(locale, "home")}
-          domain={dict.site.domain}
-          subtitle={dict.common.independentSite}
-        />
-        <LanguageSwitcher currentLocale={locale} />
+      <div className="site-wrap flex items-start justify-between gap-3 py-3.5">
+        <div className="min-w-0">
+          <BrandLink
+            href={getLocalizedPath(locale, "home")}
+            domain={dict.site.domain}
+            subtitle={dict.common.independentSite}
+          />
+        </div>
+        <div className="shrink-0 pt-0.5">
+          <LanguageSwitcher currentLocale={locale} />
+        </div>
       </div>
 
       <nav className="border-t border-border/70" aria-label="Main">

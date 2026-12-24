@@ -2,7 +2,7 @@ import { ImageResponse } from "next/og";
 import { notFound } from "next/navigation";
 import { isValidLocale, locales, type Locale } from "@/lib/i18n/config";
 import { getDictionary } from "@/lib/i18n/get-dictionary";
-import { routes, getPageKeyFromSlug, type PageKey } from "@/lib/routes";
+import { routes, getPageKeyFromSlug, isPageAvailable, type PageKey } from "@/lib/routes";
 
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
@@ -13,6 +13,7 @@ export function generateStaticParams() {
   const params: { lang: Locale; slug: string }[] = [];
   for (const lang of locales) {
     for (const key of subpageKeys) {
+      if (!isPageAvailable(lang, key)) continue;
       params.push({ lang, slug: routes[key][lang] });
     }
   }
@@ -28,7 +29,7 @@ export default async function OgImage({
   if (!isValidLocale(lang)) notFound();
 
   const pageKey = getPageKeyFromSlug(lang, slug);
-  if (!pageKey) notFound();
+  if (!pageKey || !isPageAvailable(lang as Locale, pageKey)) notFound();
 
   const dict = await getDictionary(lang as Locale);
   const title = dict.meta[pageKey].title;

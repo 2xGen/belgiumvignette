@@ -16,13 +16,13 @@ export default function LatestNews({
   if (!latest.length) return null;
 
   return (
-    <section className="py-12">
+    <section className="py-10 sm:py-12">
       <h2 className="section-heading">{dict.news.latestArticles}</h2>
-      <ul className="mt-6 space-y-0 overflow-hidden rounded-[14px] border border-border-light bg-bg-surface shadow-[var(--shadow-soft)]">
+      <ul className="mt-5 grid gap-4">
         {latest.map((article) => (
           <li
             key={article.id}
-            className="border-b border-border-light p-5 last:border-b-0 sm:p-6"
+            className="rounded-[14px] border border-border-light bg-bg-surface p-5 sm:p-6"
           >
             <ArticleListingItem article={article} locale={locale} dict={dict} />
           </li>
